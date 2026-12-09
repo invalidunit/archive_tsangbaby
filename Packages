@@ -1,0 +1,1603 @@
+Package: cn.zqbb.ccatop
+Architecture: iphoneos-arm64e
+Version: 2.3
+Section: Utilities
+Maintainer: SXX, Domo
+Installed-Size: 840
+Depends:
+Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
+Filename: ./debs/iphoneos-arm64e/cn.zqbb.ccatop_2.3_iphoneos-arm64e_20261209-0020_3b09b9311f853e601134699eb0ec94bc729eae22f8b3f310105ba52631265f98.deb
+Size: 183270
+MD5sum: e6f12e52eca255163c501ee58796ff40
+SHA1: 485a4a10529bba9c16e330b7ee095ece62b0ce25
+SHA256: 3b09b9311f853e601134699eb0ec94bc729eae22f8b3f310105ba52631265f98
+SHA512: d71d6a52cb44a5ea0a4a25a0509451976615521142d9984c0510c2aad4ab04cd006a17b012144546c70e27392ad1f94114b7bbee9714abd387f25bc491f55d29
+Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
+Name: CocoaTop
+Author: Domo, SXX
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.ccatop.png
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
+
+Package: com.82flex.unseen
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Section: Tweaks
+Maintainer: 82flex
+Installed-Size: 484
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.82flex.unseen_0.0.2_iphoneos-arm64_20261209-0020_e3cbccc4d7a3a1d376338215d1d56ad1925461564735915c120b746bb45a4d90.deb
+Size: 43304
+MD5sum: e2c554b14db98ffea55847fc0387d548
+SHA1: 05d8308d837c1265e6961af2c40f8bb7228ca475
+SHA256: e3cbccc4d7a3a1d376338215d1d56ad1925461564735915c120b746bb45a4d90
+SHA512: dfd59235d079f2b7efe08d6e1328ecf5d49c66b706943161f52a0bf84b77d3337ee431300994479ea67fa482ae397775566945b7d80c349d5a87c43644c22f5c
+Description: Neutralizes CALayer disableUpdateMask in the render server
+Name: Unseen
+Author: 82flex
+
+Package: com.82flex.unseen
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: Tweaks
+Maintainer: 82flex
+Installed-Size: 484
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.82flex.unseen_0.0.2_iphoneos-arm64e_20261209-0020_f697bfe8d49e367f4ce84f8daffc7569c589cb9b41ccd347efad0b8ef508664c.deb
+Size: 43246
+MD5sum: e563adf49ed08d3b0372fa0a6cb1064a
+SHA1: a3bbdb0211cf38c04575787e54a14eb572756445
+SHA256: f697bfe8d49e367f4ce84f8daffc7569c589cb9b41ccd347efad0b8ef508664c
+SHA512: 00e1f7b11278583a70181afbc0f1fea0eda1684b613a66f4015d644cef32c408d557edf53006efb75baa7307d30748356b9ea86da7e45f73b4cb205f7c558f58
+Description: Neutralizes CALayer disableUpdateMask in the render server
+Name: Unseen
+Author: 82flex
+
+Package: com.ali7assan.swipeselection.rootless
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Tweaks
+Maintainer: Ali7assan
+Installed-Size: 156
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.ali7assan.swipeselection.rootless_2.0_iphoneos-arm64_20261209-0020_e3d198fd882092635161922dea5cb6a20dfcc42936e8210703dbc55aede76937.deb
+Size: 22910
+MD5sum: 67563fe8c69ee77609f37d1e446dc370
+SHA1: b2139910f2707a7a6b7d913e6b1e5b1efcfec745
+SHA256: e3d198fd882092635161922dea5cb6a20dfcc42936e8210703dbc55aede76937
+SHA512: 7f777a6f46774c3ed7940a0da8bdae1827d813cdaefc5a0ea71920073a85bcb483ee47145b1319cc5f2d44c588bdce410ef5b49067caada908f384c4dba9b436
+Description: Swipe along the keyboard to move the cursor and select text.
+Name: SwipeSelection
+Author: Kyle Howells
+
+Package: com.ali7assan.swipeselection.rootless
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Tweaks
+Maintainer: Ali7assan
+Installed-Size: 156
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.ali7assan.swipeselection.rootless_2.0_iphoneos-arm64e_20261209-0020_83f2b3831321e9326a3538d9ea89606460bc77de7c6cb89902854930de638b42.deb
+Size: 18760
+MD5sum: 0801b046b2e1af5a32b6d7225fc7550c
+SHA1: a31a632649adfcb16b7b1ce05993d000adf9546e
+SHA256: 83f2b3831321e9326a3538d9ea89606460bc77de7c6cb89902854930de638b42
+SHA512: 23734ef472c9ee71f1a080feb1bba46145ef32757b5d96d63053437b73599a5ad1473d2b211514a1d22da13ffb303cb15fc4c1bf42472a744538d968db702913
+Description: Swipe along the keyboard to move the cursor and select text.
+Name: SwipeSelection
+Author: Kyle Howells
+
+Package: com.b4db1r3.ocd
+Architecture: iphoneos-arm64
+Version: 4.0
+Section: Tweaks (SpringBoard)
+Maintainer: b4db1r3
+Installed-Size: 808
+Depends: com.mrgcgamer.libgcuniversal, preferenceloader
+Conflicts: com.noisyflake.cozybadges
+Filename: ./debs/iphoneos-arm64/com.b4db1r3.ocd_4.0_iphoneos-arm64_20261209-0020_7f812f178154edffddd1a67a0b27b65b100423ee3e72fdaa4b4a427fe5c6e04e.deb
+Size: 120468
+MD5sum: 218ee269b06d629176660167a3dc4664
+SHA1: 0c328caf4f9332c932323fe9721e64483eab6a64
+SHA256: 7f812f178154edffddd1a67a0b27b65b100423ee3e72fdaa4b4a427fe5c6e04e
+SHA512: 039f708d8ca77a7629dc4178e821563771adba02618470791e01617a797f4935229fe78fd522b8da26fa58f06e9ee6a629b76bb6b29553d0f89018f4ca92396e
+Description: OCD - Obssesive Color Disorder.
+Name: OCD (iOS 15-17 | Roothide & Dopamine)
+Depiction: https://b4db1r3.github.io/d3vr3p0/depictions/web/?p=com.b4db1r3.ocd_ROOTLESS
+SileoDepiction: https://b4db1r3.github.io/d3vr3p0/depictions/native/com.b4db1r3.ocd_ROOTLESS/depiction.json
+Author: b4db1r3
+
+Package: com.brend0n.nokeyboardsettings
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: Brend0n <brendonjkding@126.com>
+Installed-Size: 216
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.brend0n.nokeyboardsettings_0.0.1_iphoneos-arm64_20261209-0020_4fc0e8a2b5984bf2d2f74488cf06c39ed43e0351be00cd6cb84012e7f69c79df.deb
+Size: 5948
+MD5sum: 3078192a9f381c294ee6ff8540d2df4c
+SHA1: b5fc79277ac9f8256ed46d7b009d8d516819f134
+SHA256: 4fc0e8a2b5984bf2d2f74488cf06c39ed43e0351be00cd6cb84012e7f69c79df
+SHA512: 41de4ea8ba3a000cf5524baae028bf2b46660a9fb0bd7c42b49a41346bcc713336032b67a7d2bcb195fa5aaec55f45a4af3b9fcf82df986d13fc32a52a8fd832
+Description: Remove Keyboard Settings and Hand Bias Switch.
+Name: NoKeyboardSettings
+Author: Brend0n <brendonjkding@126.com>
+
+Package: com.cameronkatri.quickactions
+Architecture: iphoneos-arm64
+Version: 1.0.0-2
+Section: Tweaks
+Maintainer: Cameron Katri <me+quickactions@cameronkatri.com>
+Installed-Size: 458
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.cameronkatri.quickactions_1.0.0-2_iphoneos-arm64_20261209-0020_4851ab2db892b4f37fa5dc960e0cbb0e7372f17d8857e9b40955ef81335ac971.deb
+Size: 40030
+MD5sum: 2307cd87cff89a9028e9326fd9791709
+SHA1: 2b7788c4c9d556344b033c48a25dce42aa9c3a35
+SHA256: 4851ab2db892b4f37fa5dc960e0cbb0e7372f17d8857e9b40955ef81335ac971
+SHA512: ad97366519476443405bf50f8d13542b83f34617c12b7a12aef6c27038d1a33a0f7ad02efbf0ca1018cc6a31b68dad76f38b3156fc75bac97c11a406f01c107f
+Description: Quickly launch apps from the lockscreen
+Tag: compatible_min::ios14.0
+Author: Cameron Katri <me+quickactions@cameronkatri.com>
+Name: QuickActions
+Icon: https://img.chariz.cloud/icon/quickactions/icon@3x.png
+Depiction: https://chariz.com/get/quickactions
+
+Package: com.cydiageek.ermete
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Priority: optional
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 386
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.cydiageek.ermete_1.0.5_iphoneos-arm64_20261209-0020_56ff9a78f202e4a78ec9e47a37a83dbe54979ec5a7fab1c6dbc89858fd094914.deb
+Size: 44264
+MD5sum: 0dcd0f61064bdb6b16f9e39996d3b399
+SHA1: 28cf1ccb8b387cfdda786d7e3229998b1596fc9d
+SHA256: 56ff9a78f202e4a78ec9e47a37a83dbe54979ec5a7fab1c6dbc89858fd094914
+SHA512: 52e8f7a9a487d25710b7a301c34e8eefe501462dc9076a44d0d073b99925587ea31a46a25a8576b1f20534687dbac83762f5ac5d986edb2e1f4b6c2493e99bbb
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ermeteDp
+Description: Adjustable Speed Effects opening/closing Apps/Switcher!
+Tag: purpose::extension
+Name: Ermete
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ermeteDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Author: CydiaGeek <lucaluca86@aol.com>
+dev: lucaluca86
+Icon: file:///Library/PreferenceBundles/Ermete.bundle/icon@2x.png
+
+Package: com.developlab.peektimeline
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: developlab
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: ./debs/iphoneos-arm64/com.developlab.peektimeline_1.0_iphoneos-arm64_20261209-0020_481c553a57a95be974a5c2dab68c6c80a63ce3b780539123fc67a6b70973e2af.deb
+Size: 9442
+MD5sum: c8c9c75ccd222065e5e520f43907f7eb
+SHA1: 9f46e2dcb11a2a610863500ea96e84bd2c45ad7d
+SHA256: 481c553a57a95be974a5c2dab68c6c80a63ce3b780539123fc67a6b70973e2af
+SHA512: 411ea1aaf10da08c100b3cccd23f74b96fa7447955d868f2f55e8af7d24ac8eb7c07fd0ab9a02a59ec934f4376011bfa949bcedd2b6fbed36aee9e2d4f6548d5
+Description: An awesome MobileSubstrate tweak!
+Name: PeekTimeLine
+Author: developlab
+
+Package: com.dvntm.cc18
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (< 18.0)
+Filename: ./debs/iphoneos-arm64e/com.dvntm.cc18_0.0.3_iphoneos-arm64e_20261209-0020_ab021d689f4874c2c64a5586a57a7f3cb07b322cbd61d7fbd144acd15ae8aa61.deb
+Size: 4414
+MD5sum: aa6ca7d2ae575b7c73e76606faf1d7d1
+SHA1: 62897f278010f963fb6c43985650cf6c86e7f946
+SHA256: ab021d689f4874c2c64a5586a57a7f3cb07b322cbd61d7fbd144acd15ae8aa61
+SHA512: 17a8967eb960dab60d36fb6dba1a4d5ff6bef81e65742c01d96fbbb3d616189307afccdf754587138ab328d32afe7741e734435bdc5acac810702d0ebff4e5af
+Description: Round CC modules replication, like in iOS 18
+Name: CC18
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/CC18/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://raw.githubusercontent.com/dayanch96/CC18/main/Sileo/depiction.json
+
+Package: com.dvntm.fbo
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64/com.dvntm.fbo_0.0.1_iphoneos-arm64_20261209-0020_eeebc46d62a059e0a2eacef4411d692f04d0bd3ccaa490bfc70dea4a0cd23b79.deb
+Size: 3174
+MD5sum: bc4717d8d9e580b7cdc2e2da3897112d
+SHA1: a73a9e979dc61d5a94094ecea083e95336f2bb3c
+SHA256: eeebc46d62a059e0a2eacef4411d692f04d0bd3ccaa490bfc70dea4a0cd23b79
+SHA512: 681c103fe76bc5e5a2cae53bff14d92fdfa211616ba7480cec37ba7b5acadaf8fa2dfe36051abdc5e0cf1482b889777abd563de2a1410322a92386e01feb72a2
+Description: Displays only the Browse tab and hides the tab bar
+Name: FilesBrowsingOnly
+Author: dvntm
+
+Package: com.dvntm.fbo
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.dvntm.fbo_0.0.1_iphoneos-arm64e_20261209-0020_c3d56859f35f784a64999c1459e34560a79eaa0b80d94dd530b966616e59108c.deb
+Size: 3110
+MD5sum: 4dc4f7ca521eebbc9f8b0dac36c3f3fa
+SHA1: dadeacc7205397deb032cbdee706ffcea0a65811
+SHA256: c3d56859f35f784a64999c1459e34560a79eaa0b80d94dd530b966616e59108c
+SHA512: b04e54966a99fbc973292e75b4e34a9025724f205a76b390d5f2725f701952cf3d328b65de08eb53c7eb76f7e9a46d883c9817afbeac3dd461a6ffad472018f1
+Description: Displays only the Browse tab and hides the tab bar
+Name: FilesBrowsingOnly
+Author: dvntm
+
+Package: com.dvntm.lsnoswipe
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: ./debs/iphoneos-arm64/com.dvntm.lsnoswipe_0.0.1_iphoneos-arm64_20261209-0020_cfca3c6eb79103e248a278d5cf839ddebbff5923de17e7126af501408221f820.deb
+Size: 3940
+MD5sum: 5ea6534aaaea37ebd686c6a8114ef4ba
+SHA1: 256a62a910c33017b8179d71901256673ed5ba60
+SHA256: cfca3c6eb79103e248a278d5cf839ddebbff5923de17e7126af501408221f820
+SHA512: 5511ada2c28d8d82a20a940c24db192c09698dabccc8691a5224bd55c8c59f281affdbe1e53e5933dcaddf601d091923d7db567943e24d0ff1f4134d463c5742
+Description: Disables swipe to open cam on the lock screen
+Name: LSNoSwipe
+Author: dvntm
+
+Package: com.dvntm.showmytouches
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 464
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64/com.dvntm.showmytouches_1.1.2_iphoneos-arm64_20261209-0020_295ec02b73306fdee703f3ba38afbe2f2823dcf6aa722de4a217964236910769.deb
+Size: 53208
+MD5sum: fd7f453d0e2560811aa66ba6b2261a02
+SHA1: d738dab4d8bc50d5bffdadbe11253b234d4f73f9
+SHA256: 295ec02b73306fdee703f3ba38afbe2f2823dcf6aa722de4a217964236910769
+SHA512: 8dea644411b7253663a4881d5160864f73533429670241264f962f50d58f0e8f41409da2b27d8cb72b4e40349ffc4554d577073bd4c18fac1ac08fc935f396d8
+Description: Displays your touch interactions!
+Name: ShowMyTouches
+Author: dvntm
+
+Package: com.exile90.icleanerpro
+Architecture: iphoneos-arm64e
+Version: 7.10.0
+Section: Utilities
+Maintainer: Ivano Bilenchi <support@ib-soft.net>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: org.altervista.exilecom.icleaner
+Replaces: org.altervista.exilecom.icleaner
+Filename: ./debs/iphoneos-arm64e/com.exile90.icleanerpro_7.10.0_iphoneos-arm64e_20261209-0020_508ff17ba523a9299f7220c3cec5af8613053b60afb778cc5c8fd16bd4f94e02.deb
+Size: 969248
+MD5sum: f7f3fb2c7740cf31428e467386ae6602
+SHA1: 3a1683f2b6d34b37e79f9a7916887d04d7792bcc
+SHA256: 508ff17ba523a9299f7220c3cec5af8613053b60afb778cc5c8fd16bd4f94e02
+SHA512: 6ee47017f552fadc70900845d56729a69f57d8d449ce740dbd4d7a6906d6e9ea0510aa2a463f62f846def4664c6f279f26ab1430cb29a7a067c881aeeeed5e12
+Homepage: http://ib-soft.net/icleaner
+Description: The first real iOS system cleanup and management utility
+Name: iCleaner Pro (Roothide)
+Author: Ivano Bilenchi <support@ib-soft.net>
+Depiction: http://ib-soft.net/depictions/?pkgId=com.exile90.icleanerpro
+Icon: https://raw.githubusercontent.com/BarabaVip/Baraba/refs/heads/main/iCleaner.png
+
+Package: com.iamdega.uiscroller
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Section: Tweaks
+Maintainer: iamdega
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64/com.iamdega.uiscroller_1.0.5_iphoneos-arm64_20261209-0020_897a84b024f3f6dd016a68943c6048e05162089e713453b0907ac98239e0e6fd.deb
+Size: 9486
+MD5sum: 3f24168288cf1389ddafe20a33d3a1cd
+SHA1: aeb3930faf336bcedac9e0e99e394b0b8243e256
+SHA256: 897a84b024f3f6dd016a68943c6048e05162089e713453b0907ac98239e0e6fd
+SHA512: 697eea907501b2c2a792e3ae7d9a52955acce9c4f4db1924665f24bad667bd1d9dab6a41aa7e0ac01c051433d49df5fc6a5c8b291e343fc4711e72e36219cd67
+Description: Rest your fingers, automate scrolling any pages!
+Name: UIScroller
+Author: iamdega
+Icon: https://i.postimg.cc/7Z9SYWZS/UIScroller.png
+
+Package: com.iamdega.uiscroller
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: iamdega
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.iamdega.uiscroller_1.0.5_iphoneos-arm64e_20261209-0020_4e6eb1c4ddc7b6d4494b28c0e319eefa7e9316c547d42b2324e2e30d9f9bda7b.deb
+Size: 9428
+MD5sum: 6c7e877f6c0417742e2c88f91d57c843
+SHA1: f551f53f17bcc95d2cbbb02f414a5d9d7c4b5a55
+SHA256: 4e6eb1c4ddc7b6d4494b28c0e319eefa7e9316c547d42b2324e2e30d9f9bda7b
+SHA512: 48fbad261557d1f2c9f93aa29d82ab05704b5e994981565d8a88b3abacde2734d470408cc929f5edf3814f533d533ca09d35df4ec4001716b6082132f5ceae02
+Description: Rest your fingers, automate scrolling any pages!
+Name: UIScroller
+Author: iamdega
+Icon: https://i.postimg.cc/7Z9SYWZS/UIScroller.png
+
+Package: com.iarrays.biolocker.rootless
+Architecture: iphoneos-arm64
+Version: 1.15.0-beta-2
+Section: Utilities
+Maintainer: IArrays <support@iarrays.com>
+Installed-Size: 2916
+Pre-Depends: firmware (>=15.0)
+Depends: mobilesubstrate, preferenceloader, com.iarrays.libiarrays.rootless (>= 1.0.16)
+Conflicts: com.rpetrich.biolockdown, net.limneos.bioprotect, com.iarrays.biolocker.roothide
+Filename: ./debs/iphoneos-arm64/com.iarrays.biolocker.rootless_1.15.0-beta-2_iphoneos-arm64_20261209-0020_3d5a48f7f31cc6eaeb47b4fc0eddea28eabe95d4569b3839298bd2d99d80b014.deb
+Size: 660544
+MD5sum: a830bcaea0fe4ff46d0004e4119afaf6
+SHA1: 0663b559043e08a842234845b2b2c97b7f9a10d5
+SHA256: 3d5a48f7f31cc6eaeb47b4fc0eddea28eabe95d4569b3839298bd2d99d80b014
+SHA512: 59efdd6576a77f7897f59ce73487060aa959b31fbc0637c8b0965be77346ffda064bcda44597ddd168e66899d8fbc3a72a87dc2db262799d4fce10400df5988d
+Homepage: http://iarrays.com/
+Description: Simple, light weight and elegant locker for your apps. Protect your apps with Face ID or Touch ID or a custom passcode.
+Name: Bio Locker (Rootless iOS 16 to 15)
+Depiction: http://iarrays.com/depiction/biolocker
+SileoDepiction: http://iarrays.com/sileo-depiction/biolocker/biolocker.json
+Author: IArrays <support@iarrays.com>
+Sponsor: IArrays
+Icon: https://iarrays.com/sileo-depiction/biolocker/icon.png
+
+Package: com.iarrays.libiarrays.rootless
+Architecture: iphoneos-arm64
+Version: 1.0.16-beta-15
+Section: Development
+Maintainer: IArrays <support@iarrays.com>
+Installed-Size: 656
+Pre-Depends: firmware (>=9.0)
+Conflicts: com.iarrays.libiarrays1, com.iarrays.libiarrays, com.iarrays.libiarrays.roothide
+Filename: ./debs/iphoneos-arm64/com.iarrays.libiarrays.rootless_1.0.16-beta-15_iphoneos-arm64_20261209-0020_f3c0c618960d52e18fbb438a075a030aba82a524199b4fdd5c0b97a9eba64d10.deb
+Size: 120386
+MD5sum: 328c308d158d6147c579ff9b022e74ec
+SHA1: 8141d41df9cd00bec7366b1511911432177c8b14
+SHA256: f3c0c618960d52e18fbb438a075a030aba82a524199b4fdd5c0b97a9eba64d10
+SHA512: 3f00ebfb90580f4beca5be34803d3f5f5017ac54cf2f805d0d8fff1b06ca510bfff2d0baf6ea368491b54a37b186811545120def4e6bebf7a09b796f109bba4f
+Homepage: http://iarrays.com/
+Description: Should be used only by IArrays products. This is closed library and no support is provided for this package.
+Name: libiarrays (Rootless)
+Author: IArrays <support@iarrays.com>
+Sponsor: IArrays
+
+Package: com.icraze.swipeselection
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 156
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.icraze.swipeselection_2.0_iphoneos-arm64_20261209-0020_a27263299acee94a506b4447f789dee652a0e03fe2e76f686ece619910354e57.deb
+Size: 14200
+MD5sum: 590ba52bacebd881e2f2fa69ab1a2f26
+SHA1: a489496646bd67f2a9a6eee2fbef5ce4c97a6bf2
+SHA256: a27263299acee94a506b4447f789dee652a0e03fe2e76f686ece619910354e57
+SHA512: 98ade706bda19aa6805fb8ec6773e849d52c1ea9ca43c1f1afd44ec2538293f8c3ada990a94b69be626c8f7cc0ed9a56184e5a1d22cedb456684e5142a486df4
+Description: Swipe along the keyboard to move the cursor and select text.
+Name: SwipeSelection
+Author: Kyle Howells
+
+Package: com.ikilledappl3.autofolderclose-rootless
+Architecture: iphoneos-arm64
+Version: 1.1
+Section: Tweaks
+Maintainer: michaelmelita1
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.ikilledappl3.autofolderclose-rootless_1.1_iphoneos-arm64_20261209-0020_43848a0646ec5cc2a0a71bb5be9d4bae5fb3e009d618c54a4919951e7c8efe0a.deb
+Size: 3302
+MD5sum: 8fe5ac45af861cb328f7f06e3c269827
+SHA1: ae5d3478b667b1fefbd86aec25d726640c21c43a
+SHA256: 43848a0646ec5cc2a0a71bb5be9d4bae5fb3e009d618c54a4919951e7c8efe0a
+SHA512: 3bb2f6c77bbcf14af57568ced5c95d40ac25f07fb60a47475ee2471ea0597e3e2f5ded74942b4ef17b31d4e9aa3900b157a93d46a062fa4d6cb2b2b5c82c1701
+Description: Closes your folder when you launch an application.
+Name: AutoFolderClose
+Author: iKilledAppl3
+Depiction: https://michaelmelita1.github.io/depictions/?p=com.ikilledappl3.autofolderclose
+Sileodepiction: https://michaelmelita1.github.io/sileodepictions/com.ikilledappl3.autofolderclose/info.json
+
+Package: com.lclrc.hammerit
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Section: Tweaks
+Maintainer: lclrc(SquidForce)
+Installed-Size: 3808
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: ./debs/iphoneos-arm64/com.lclrc.hammerit_1.7.1_iphoneos-arm64_20261209-0020_541973ff6c9099deae095555627ee2d6c04d405e39ffff5e75a9751d22636cc2.deb
+Size: 977970
+MD5sum: d70699b93e4c1d86aa21a963427ca3cd
+SHA1: 575137e624ea6d038c4ab4dcc7da9a01ee417fc6
+SHA256: 541973ff6c9099deae095555627ee2d6c04d405e39ffff5e75a9751d22636cc2
+SHA512: 77a5790ec5dbe52a86abea9dbe41cf64d0f9e17f498eb7b0128c59f42ab7407c56b778d1bdaaaa0253bb6dd04a55bd7dca3ac8de4378c6f7ebd180ca3bec8cac
+Description: Control your text or translate as you wish.
+Name: Hammer It
+Author: lclrc(SquidForce)
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
+
+Package: com.lclrc.recordanywhere
+Architecture: iphoneos-arm64e
+Version: 1.1.0-1
+Section: Tweaks
+Maintainer: Muirey03 & lclrc
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.lclrc.recordanywhere_1.1.0-1_iphoneos-arm64e_20261209-0020_5001d22310d2595da6bda5d94333483408697dd5b659755c27c1fd47bb1f335d.deb
+Size: 4180
+MD5sum: 9bede24b0e7ea224fc81cdb90357bc8d
+SHA1: 72a51deac04c8fca8e5316378c8d8ed6b5b737b7
+SHA256: 5001d22310d2595da6bda5d94333483408697dd5b659755c27c1fd47bb1f335d
+SHA512: 714805cbd78efc8ce05b4c302857bf0f93ceefff4284cdd252185a16ae3062085fae0a7025066a916663e005d805bddb347afce20e78b669a339e2c4427f8294
+Description: enable screen recorder always work even on lock screen
+Name: RecordAnywhere
+Author: Muirey03 & lclrc
+
+Package: com.netskao.injectipa
+Architecture: iphoneos-arm64
+Version: 1.5-5
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 1128
+Depends: firmware (>= 14.0)
+Filename: ./debs/iphoneos-arm64/com.netskao.injectipa_1.5-5_iphoneos-arm64_20261209-0020_cea8d5533b7ebcebf19ea35f5a2d1344111ccd65edf179c523235b46f2c2a1fb.deb
+Size: 346994
+MD5sum: 8c9e7afcde17973472a833fe53bcb27f
+SHA1: a782818d05d1eccc9327b6f7dc1d03fb3386f30e
+SHA256: cea8d5533b7ebcebf19ea35f5a2d1344111ccd65edf179c523235b46f2c2a1fb
+SHA512: 00370d313058a2439b0deaf14d37f446448ebd50a44b5a0e701963ecdddae57acf692102df096941d24e1a53ce18383dc59c34fdcaaaf4d3ba7c0d46f66d0b33
+Description: InjectIPA Tool
+Name: injectipa
+Author: Netskao
+
+Package: com.pantsthief.flexing
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: Tweaks
+Maintainer: Tanner Bennett <thepantsthief@me.com>
+Installed-Size: 284
+Pre-Depends: firmware (>= 8.0)
+Depends: libflex, mobilesubstrate
+Conflicts: com.dgh0st.flexall, gg.gh0stbyte.flexivator, com.shmoopillic.flexible, applebetas.ios.tweak.devtools.flexgesture, com.creaturecoding.flexer, com.lacertosusrepo.flex4me, me.nepeta.flexxx, com.ipadkid.flexit, com.qiop1379.flexbar, com.leftyfl1p.reflex
+Filename: ./debs/iphoneos-arm64e/com.pantsthief.flexing_1.5.2_iphoneos-arm64e_20261209-0020_9368f575e0b7bd730040d92ff0bff26b6fcffa6f562540260f9a4235fd32a693.deb
+Size: 19698
+MD5sum: 2dfa9ec9e8a64fd166200e29b630bf14
+SHA1: 78c0ca739f59488f731fc45592888db4e5fa4e28
+SHA256: 9368f575e0b7bd730040d92ff0bff26b6fcffa6f562540260f9a4235fd32a693
+SHA512: 69a40fcc10e36724dfb53cc707712af2a4115ca75969ba242246951dd715948c3672d945e3bceed12567429f2379c30d4b6c8372fb5e6465ede88516653a43f8
+Description: Open FLEX anywhere!  aka FLEXTool/FLEXList
+  .
+  Usage:
+  - long press status bar on home screen
+  - three-finger long press on app views
+  .
+Name: FLEXing
+Author: Tanner Bennett <thepantsthief@me.com>
+Depiction: https://nscake.github.io/package.html?package=com.pantsthief.flexing
+SileoDepiction-unused: https://nscake.github.io/depictions/com.pantsthief.flexing.sileo.json
+
+Package: com.ps.recordpause
+Architecture: iphoneos-arm64
+Version: 2.0.7
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 184
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Filename: ./debs/iphoneos-arm64/com.ps.recordpause_2.0.7_iphoneos-arm64_20261209-0020_77a55fee2fa8257e6a560c525257d7882d3265a533de249bde73e0cbca5ce830.deb
+Size: 11626
+MD5sum: c855725717acf4ed2a507157be0da035
+SHA1: 978885af8156f6b94cf7c189339180f6160e91b4
+SHA256: 77a55fee2fa8257e6a560c525257d7882d3265a533de249bde73e0cbca5ce830
+SHA512: 8d574a58ccb5d7966e2c3a4e85ca3aa8ca76dec50caa1b0d5d8aab13914e0b8f1884ebd0fba0c9d58efbad782a12694d6e93672d5abc64e894ad5b2f8b8e746f
+Description: Pauses/resumes video recording in iOS Camera app.
+Name: RecordPause
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+
+Package: com.ps.recordpause
+Architecture: iphoneos-arm64e
+Version: 2.0.7
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 184
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Filename: ./debs/iphoneos-arm64e/com.ps.recordpause_2.0.7_iphoneos-arm64e_20261209-0020_67cd8c8f22966b291eb32c8f69a3a4ee33ddbf7f58b93949ec3ca585f80f52c9.deb
+Size: 11578
+MD5sum: 5bec990b9af80eb164533401ceefccd3
+SHA1: e8fd65110b5c68adad277ab4e50caf18c69fd817
+SHA256: 67cd8c8f22966b291eb32c8f69a3a4ee33ddbf7f58b93949ec3ca585f80f52c9
+SHA512: 48907c29693b5cca6d5a3063bd2b8b716fb5f1d0c8fc7fb08dbdb0c86e13e8345a5331d9596757a5bca1c4322241dcd55ecbefbeccbdf1bcf6fe2f118a773ca4
+Description: Pauses/resumes video recording in iOS Camera app.
+Name: RecordPause
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+
+Package: com.ps.smoothcursorios13
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: org.thebigboss.smoothcursor
+Filename: ./debs/iphoneos-arm64/com.ps.smoothcursorios13_0.0.1_iphoneos-arm64_20261209-0020_a0d6d8dccd184fae9ccde5da0babe9b51af62312a862ad17eccf5d5e0bbe1e5b.deb
+Size: 2984
+MD5sum: 8998472b4706063d7513b62483a4aa59
+SHA1: 7bf3543ddedccc2af54f65ac498ea45317246bf4
+SHA256: a0d6d8dccd184fae9ccde5da0babe9b51af62312a862ad17eccf5d5e0bbe1e5b
+SHA512: 82984c60c5e0eeaecac6f26de87a53990dc24e96f7d1431dcb330232c23f6d114be969289a38eee3fac8366d7e004fb2fe9ef976636a4271eeae9c16a3478bef
+Description: Office 2013-styled cursor animation.
+Name: SmoothCursor (iOS 13+)
+Author: PoomSmart
+
+Package: com.ps.smoothcursorios13
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: Tweaks
+Maintainer: PoomSmart
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: org.thebigboss.smoothcursor
+Filename: ./debs/iphoneos-arm64e/com.ps.smoothcursorios13_0.0.1_iphoneos-arm64e_20261209-0020_a07e4949260873f39087b6c6ee4c1778ab3b368bee1f6fed69de5159ed53e543.deb
+Size: 2996
+MD5sum: 547fe5a2f58304e1fded9f655f298967
+SHA1: d9d7eb684996fa1fa96b849e1d9e3d20d7fa1fe3
+SHA256: a07e4949260873f39087b6c6ee4c1778ab3b368bee1f6fed69de5159ed53e543
+SHA512: bee33e6d2580e13dcf73ed82a0a34d3bc172dcc8e79402ad8e56a5e7c4bdfdb8fb25c282dcbdd465cab97cbbdfcf61335707b920ef27c6af04315c7dc4907855
+Description: Office 2013-styled cursor animation.
+Name: SmoothCursor (iOS 13+)
+Author: PoomSmart
+
+Package: com.qiop1379.swipeextenderx
+Architecture: iphoneos-arm64
+Version: 1.6.2
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Filename: ./debs/iphoneos-arm64/com.qiop1379.swipeextenderx_1.6.2_iphoneos-arm64_20261209-0020_cc27a9fc49d11a756f4e1a3d8e84cab82bef19c561f02ea13f1776cceed1ea25.deb
+Size: 85760
+MD5sum: 8c9e9aec473ff1b51cdd303b26f7e7e3
+SHA1: 3bee396e045065641b1fb539d55e84a4501b20af
+SHA256: cc27a9fc49d11a756f4e1a3d8e84cab82bef19c561f02ea13f1776cceed1ea25
+SHA512: 4dc18b93eb7b8884bbb3824211a993f5904205e71f8aa33cd0ad67eb28928c82ecf5d3ff4350c01f8aea713f992e8f96c6ecbe81365b4b0f2e958b46a42ad707
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Tag: compatible_min::ios14.0
+Author: MiRO <tweaks_support@miro92.com>
+Name: SwipeExtenderX
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+
+Package: com.roothide.lockdown
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: Tweaks
+Maintainer: roothide
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.roothide.lockdown_2.0_iphoneos-arm64e_20261209-0020_503928cc010c1b4c037ec31d714581ce59470837a8b6f225d3cc17509c317ac4.deb
+Size: 5256
+MD5sum: 6b62ffea6abd0054b8d32d3d32789c37
+SHA1: 1a5fdb1dbbf1389db596c2eb6b3aca3491a01818
+SHA256: 503928cc010c1b4c037ec31d714581ce59470837a8b6f225d3cc17509c317ac4
+SHA512: ccb9a925619819b456a24ea6d69772e7a261e75143182bda36605a1c2000a8cd7a8a0678bd4163892717299c7850b22bde40884672c886eb52f26f4411fad833
+Description: JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Enabled by default!
+Name: lockdown
+Author: roothide
+
+Package: com.squidforce.moreactionsforappicon
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: SquidForce
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.squidforce.moreactionsforappicon_1.1.0_iphoneos-arm64_20261209-0020_615a9981c38abc2c741c750f07e6a506bae66e7883fde2c4070508f963066051.deb
+Size: 8286
+MD5sum: b62ea82a38f5399bd394d7c27d96786d
+SHA1: 66bf4e0fe523dd8d99afb918fd934c35a2e5c652
+SHA256: 615a9981c38abc2c741c750f07e6a506bae66e7883fde2c4070508f963066051
+SHA512: be8963489e2f6ad417212c12a2be592b513466fa90f68595fd65a4630543666b9c8ff083d259522d033db37b2bcbddb882d8e9921f84657c035a99bbef4cd83a
+Description: 添加“应用标识符”，“应用设置”和“在AppStore中查看”动作，并去掉多余动作。More actions for AppIcon's 3D Touch menu, and less duplicated actions.
+Name: 应用3DTouch菜单
+Author: SquidForce
+
+Package: com.subdiox.storeswitcher2
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 216
+Depends: firmware (>= 11), mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64_20261209-0020_3a07ed55194913121f5bb0ff27703d9fa86e06972b3f012ea8e813104a6eace6.deb
+Size: 22860
+MD5sum: c1c74bcdb70a422b7ded0d1c26f25459
+SHA1: 7b02f5c0331389bebd440d2996684ae90d8f80a8
+SHA256: 3a07ed55194913121f5bb0ff27703d9fa86e06972b3f012ea8e813104a6eace6
+SHA512: a0aab1277763caaf660713f4e36ddd761c2b05dcd5797bd56adba575338bae1e6697efe7e1a9a987c4e7fad1010a05277803efafac05402b05a9a19037eb6bcc
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Name: StoreSwitcher 2
+Author: subdiox
+
+Package: com.subdiox.storeswitcher2
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: iosdump
+Installed-Size: 216
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11), mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64e_20261209-0020_10c804442810e40fdcf89c9ea7ffcdd88428ae92461048db56ca906a706bb67b.deb
+Size: 32028
+MD5sum: c988173b8b56d9c8c57cbbf01c5279d1
+SHA1: ddd6e80dde072cc93b06baa349d5d8f081467123
+SHA256: 10c804442810e40fdcf89c9ea7ffcdd88428ae92461048db56ca906a706bb67b
+SHA512: bc7c1607bfb5f0d0788f8bd65a6e571d17f1353f38b639d6af515dba40e76bef846b9a503b6cbbbf2ab557ff3b964c4c581678a9e54d9930ba9a13dddcf6e09f
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Name: StoreSwitcher 2
+Author: subdiox
+
+Package: com.tomaszpoliszuk.colorpickerwell
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Development
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 198
+Depends: firmware (>= 9.0), org.thebigboss.libcolorpicker | firmware (>= 14.0)
+Filename: ./debs/iphoneos-arm64/com.tomaszpoliszuk.colorpickerwell_1.0.0_iphoneos-arm64_20261209-0020_1d094fb2c23d4e4330d0d334f6fbf4a3eb5e48ca66fe0c9f4138afd61e861a2c.deb
+Size: 33932
+MD5sum: a2aa9b989fc3cec4e4c107d1d86756ba
+SHA1: e17821fed9407b9e2e2d5028cfd59b20ec21592b
+SHA256: 1d094fb2c23d4e4330d0d334f6fbf4a3eb5e48ca66fe0c9f4138afd61e861a2c
+SHA512: 5fc008409574220741b2846105016637d0e526775a0cdf867a9adb06151b3e938c1d208535d7740800520f5122c85d262b6e36c3d59c647a3d01d12695b09030
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=colorpickerwellDp
+Description: Color picker framework for developers
+Tag: role::developer
+Name: Color Picker Well
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=colorpickerwellDp
+Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: tomaszpoliszuk
+
+Package: com.tomaszpoliszuk.colorpickerwell
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Development
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 198
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 9.0), org.thebigboss.libcolorpicker | firmware (>= 14.0)
+Filename: ./debs/iphoneos-arm64e/com.tomaszpoliszuk.colorpickerwell_1.0.0_iphoneos-arm64e_20261209-0020_6b02719d6ee0a457ac0b5fe9e7307e635f01eca4edbeefc74e300f07cd07f7ca.deb
+Size: 38792
+MD5sum: 308d55a90848156cef483c62f42edf6e
+SHA1: 1c3dd9a7564ad87fdf6aa50b37c848463faf27cc
+SHA256: 6b02719d6ee0a457ac0b5fe9e7307e635f01eca4edbeefc74e300f07cd07f7ca
+SHA512: c51493a4020526acb774c6fed1c7c6cb60e531e1fc2420dc0c850ec09c958fb4e1322bf351ed83210266dd1ef0863786c01bad5395b8d29cdc9f2ec458bdf79c
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=colorpickerwellDp
+Description: Color picker framework for developers
+Tag: role::developer
+Name: Color Picker Well
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=colorpickerwellDp
+Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: tomaszpoliszuk
+
+Package: com.tomaszpoliszuk.dockcontroller
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 409
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.tomaszpoliszuk.colorpickerwell, com.chpwn.iconsupport | firmware (>= 13.0)
+Filename: ./debs/iphoneos-arm64/com.tomaszpoliszuk.dockcontroller_2.1_iphoneos-arm64_20261209-0020_ce8896da6cd730b31a1854bb70e5be3a2739baac44655357907b47f1dbb48cf5.deb
+Size: 62440
+MD5sum: 93e441de4b90edd9c404b64f310d93c7
+SHA1: 634096fa7e2b4f161e72a2df7450e7a293538342
+SHA256: ce8896da6cd730b31a1854bb70e5be3a2739baac44655357907b47f1dbb48cf5
+SHA512: 79ca8e252c25d91b9c241c71d8c242f24ea6abb0c161f302b64918ab2894deb236280e833c6ab87e08bf58e352d70b505da222f7f1bf0016dc3b619e2c929f6c
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dockcontrollerDp
+Description: Control Your Dock
+Tag: purpose::extension
+Name: Dock Controller
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dockcontrollerDp
+Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: tomaszpoliszuk
+Icon: file:///Library/PreferenceBundles/DockControllerSettings.bundle/icons/DockController@3x.png
+
+Package: com.tomaszpoliszuk.dockcontroller
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 409
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.tomaszpoliszuk.colorpickerwell, com.chpwn.iconsupport | firmware (>= 13.0)
+Filename: ./debs/iphoneos-arm64e/com.tomaszpoliszuk.dockcontroller_2.1_iphoneos-arm64e_20261209-0020_a645d62b09a0289d5c38a1425648e998a9675e7accbdea4cbed9b5492eb6340f.deb
+Size: 73620
+MD5sum: e54087f03a7c2b11897a7c73ed6d6273
+SHA1: 4e404f5690a0fe2add6bcc2fceae7121e7570406
+SHA256: a645d62b09a0289d5c38a1425648e998a9675e7accbdea4cbed9b5492eb6340f
+SHA512: de74727c1d192f0b67140ff1e9311ab1f81dfc9500509f29f31989aa8e440892420dfd474998d82912cbaf49f4e58ec5cbd666200f3b0b73c298bf3ddf3c8226
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dockcontrollerDp
+Description: Control Your Dock
+Tag: purpose::extension
+Name: Dock Controller
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=dockcontrollerDp
+Author: Tomasz Poliszuk <tomaszpoliszuk+bigboss@gmail.com>
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: tomaszpoliszuk
+Icon: file:///Library/PreferenceBundles/DockControllerSettings.bundle/icons/DockController@3x.png
+
+Package: com.tsangbaby.arcx
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1716
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Conflicts: com.arcx.launcher
+Replaces: com.arcx.launcher
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.arcx_1.1.3_iphoneos-arm64e_20261209-0020_5a2e934560f377541ee4ac7e5808c60f1161aa91f04e2852ff505505e0820b7d.deb
+Size: 293486
+MD5sum: a5816c91880a666ef2b8d042a7e98b2e
+SHA1: 38f66d14d99ea3caf4673da2699cb385e9bd3c70
+SHA256: 5a2e934560f377541ee4ac7e5808c60f1161aa91f04e2852ff505505e0820b7d
+SHA512: afe69d77671c424e5d71b7cc62fbe513307e4e46ac03d2c8cffd0a17956dc1a0b534d7e766f9c82238fc6abcfa05ebf29de0bed634efbd89dba20ffc403336b5
+Description: Independent Arc-X fullscreen app launcher.
+Name: Arc-X
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Arc-X.png
+
+Package: com.tsangbaby.autoscroll
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Maintainer: Tsangbaby
+Installed-Size: 56
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.autoscroll_0.0.1_iphoneos-arm64e_20261209-0020_cfb4588257119629e7ddab3dd9882a4472b76361b087ae9b171f74f31dd6b6db.deb
+Size: 2590
+MD5sum: 41740244260e665e939336b264dd93c1
+SHA1: 967c6e7ef71ae5f46287cc02fbc30c04ecb81e5f
+SHA256: cfb4588257119629e7ddab3dd9882a4472b76361b087ae9b171f74f31dd6b6db
+SHA512: 7d7922c4f80ba957b3d5769210d112f09868d04d09d3d6247fa361957b79bf45be693dc2da43b5ba8a56ad1c72b9d598d06e5cad113ff7568614e1e17e73164e
+Description: AutoScroll scroll behavior tweak for RootHide.
+Name: AutoScroll
+Author: Tsangbaby
+
+Package: com.tsangbaby.copylite
+Architecture: iphoneos-arm64e
+Version: 1.8.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1800
+Provides: me.tomt000.copylog
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy
+Conflicts: me.tomt000.copylog, com.newbie.ioscopy
+Replaces: me.tomt000.copylog, com.newbie.ioscopy
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.copylite_1.8.6_iphoneos-arm64e_20261209-0020_f8a48f3fbb1ea5558830eb09c8a19538e4def74c5ae9da369a4029ec3bd60977.deb
+Size: 242818
+MD5sum: 2d6c7d6d5c7482caea30e5a97d72248b
+SHA1: eec835d8d6f2b739d429043968c5f46fd1b04abe
+SHA256: f8a48f3fbb1ea5558830eb09c8a19538e4def74c5ae9da369a4029ec3bd60977
+SHA512: a7c42d41d6933529e9c93ccced01a84f53c4f8fed6ef3d0b7d98079a9ace7a6c4fb5436f62ad25ec5422624fad57b43c3055d4d60694fdd41be0bdcf0849c304
+Description: CopyLite clipboard history manager for iOS with text, image, search, and paste support.
+Name: CopyLite
+Author: Tsangbaby
+Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 0.9.17
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3072
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.galaxy_0.9.17_iphoneos-arm64_20261209-0020_bf71804ae4be51bc635761c81c6203ac95ec12c9cb02458cd0ef22a8aaf5d6ec.deb
+Size: 742622
+MD5sum: d3ff04fe9df6fca302057734bedfba11
+SHA1: cf8311a5efe62b198b434057c58cd6caafe72f12
+SHA256: bf71804ae4be51bc635761c81c6203ac95ec12c9cb02458cd0ef22a8aaf5d6ec
+SHA512: a4b5710d2cde7a6ab299d6fa320fb8c5c78d0a60ff1cc112074b649c877f12d4418429bbceac6c01962a895da22fd18ba75e88b022431db5a7e680d1f41090e4
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.9.17
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3072
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.galaxy_0.9.17_iphoneos-arm64e_20261209-0020_7f91aa900d9d803160019321bf53d033024146a3fcdc2a2cfd090c05928e9c0c.deb
+Size: 742608
+MD5sum: fa8ef62195fc7098ce8aa672e6ef3835
+SHA1: 75c1bea84407b919b585bbbabde0dd293a524464
+SHA256: 7f91aa900d9d803160019321bf53d033024146a3fcdc2a2cfd090c05928e9c0c
+SHA512: af05136fe2e929d5cd1d4e3b19ada1dfc16777a11d5b825eb44201a692d04b5b216057ee14a1f92b31bd0d9c68fd1599eceaf22a986ae9ed6fb8679f48206de9
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.kbrc
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.kbrc_1.0.3_iphoneos-arm64_20261209-0020_c01ee2713a06eb5f048f51790c5fd49defb01201dd374014ae61f62fff0d67c4.deb
+Size: 4078
+MD5sum: 61ce45cf4c17966fd32b5b5293792a64
+SHA1: 4a49bdb414070dbf74efd603dbccfd7cd4c8f1eb
+SHA256: c01ee2713a06eb5f048f51790c5fd49defb01201dd374014ae61f62fff0d67c4
+SHA512: dd6dd4946d758555b05abf55b992cf13b8bd650a3ee44fa7857b6d1a7aeefbbc1dff6bf62ef8c27696fad91bd8c50c9c734926be5fb1e9d6236f554b7b79b6f5
+Description: 调整系统键盘按键圆角，让键盘外观更加圆润、简洁。需要 iOS 15 或更高版本。
+Name: 系统键盘圆角
+Author: Tsangbaby
+
+Package: com.tsangbaby.kbrc
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.kbrc_1.0.3_iphoneos-arm64e_20261209-0020_1e2896609510e24fa7bed676277e1b6214bb5c8d1d2a72ab8024c244499f48cb.deb
+Size: 4020
+MD5sum: cf6a80358411ac36060bc6219232e164
+SHA1: 1f5d0b51afb89fd0cf1e5ea22615d8b7f4760bf2
+SHA256: 1e2896609510e24fa7bed676277e1b6214bb5c8d1d2a72ab8024c244499f48cb
+SHA512: 713fa78f9910c7c5effe087097b0c8168c93863a112aff60b1700701e0e0967fb7d848dba1e905e1bed364ae2028ed4e7a613e12aa529baac779d3b76e63285b
+Description: 调整系统键盘按键圆角，让键盘外观更加圆润、简洁。需要 iOS 15 或更高版本。
+Name: 系统键盘圆角
+Author: Tsangbaby
+
+Package: com.tsangbaby.lecard.wuyu
+Architecture: iphoneos-arm64
+Version: 991.1.10
+Section: Tweaks
+Maintainer: Crassna
+Installed-Size: 1852
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.lecard.wuyu_991.1.10_iphoneos-arm64_20261209-0020_8595e8676ee6458cef3ca9b0381dc2a000513b6cc91899242d9847de883bf4c4.deb
+Size: 385312
+MD5sum: 82ad4c0712b6482e46db5a6fe70011ee
+SHA1: 310df8629492bde1510803dfff188262a65ae274
+SHA256: 8595e8676ee6458cef3ca9b0381dc2a000513b6cc91899242d9847de883bf4c4
+SHA512: 2a322a7e7ccea79ce458dd604d41e45a12f68b362a273ef0f8469f34fd0bab4c12dda19b0187f1bf6ae0789e1c844d982f6d1e41700a0b5bd1f16afb3d1a77da
+Description: AppLecard默认值恢复工具,无限安全模式安装恢复。
+Name: AppLecard Special
+Author: Crassna
+
+Package: com.tsangbaby.ntfy
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 528
+Provides: com.witu.ntfy
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.witu.ntfy
+Replaces: com.witu.ntfy
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.ntfy_1.0.5_iphoneos-arm64e_20261209-0020_c3eee7231db957a7a57f298e0407037a39985c96ab24358f5139109e062200fc.deb
+Size: 82560
+MD5sum: d4d5dd35aede410ca13e4eda9bcd3942
+SHA1: ff1a9cf4bb52971cb49a62048f274638d9154a95
+SHA256: c3eee7231db957a7a57f298e0407037a39985c96ab24358f5139109e062200fc
+SHA512: acb9cc1cd0cdc52951ca3037bff05465515f81b9158059a17e04aa4c988946ac5e8ffad34acfc4fcacb73dcffbb216da9656b2c81e58ec1a4280c77c828ef19e
+Description: Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders.
+Tag: compatible_min::ios15.0
+Name: Ntfy
+Author: Tsangbaby
+
+Package: com.tsangbaby.pancake-rootless
+Architecture: iphoneos-arm64
+Version: 2.3
+Section: Tweaks
+Maintainer: AnthoPak <anthopakdev@gmail.com>
+Depends: firmware (>=11.0), mobilesubstrate, ws.hbang.common (>= 1.14), com.opa334.altlist, firmware (>= 11.0)
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pancake-rootless_2.3_iphoneos-arm64_20261209-0020_19ec51c75050ec6ccd609f9fabecfb2fcd43ffcf6a6f77ccd6cc37a73b9de02b.deb
+Size: 111916
+MD5sum: a08c12f4be721cf5277f4563b3669e4e
+SHA1: 54999d1d5d1481ef09c48671b02cc9b43dd07059
+SHA256: 19ec51c75050ec6ccd609f9fabecfb2fcd43ffcf6a6f77ccd6cc37a73b9de02b
+SHA512: 274accd117080a9e089fb36099886fd3c4c85bceb3cd5525307aa1cb59b93178221a3e762a18dc45d58c716c20a5296c82a5a30095ebaa6470ce18d8b2a635e7
+Description: 个人汉化自用！Interactive dismiss gesture on the whole screen in all apps and ability to restore previous page
+Name: PanCake (Rootless) 汉化版
+Icon: https://repo.anthopak.dev/assets/com.anthopak.pancake-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pp_1.1.7_iphoneos-arm64_20261209-0020_584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796.deb
+Size: 107114
+MD5sum: 5e8a8315d19aecdb1cf3f820cd1a1c5a
+SHA1: 1659b76298202a6393df2d87bf9a0c07ab0f3da4
+SHA256: 584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796
+SHA512: 9734b67134d593e5b83df9c37c0f91298c7b8aa889dc14bff5eaf26f1d9384b6fc4fc31e5d2dd8b8ae47d7e1f4a43ed2a9bc3ed144a9b2999e9a4d7d49c13d3b
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.7_iphoneos-arm64e_20261209-0020_cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c.deb
+Size: 105512
+MD5sum: f9a13eacf0b714a3ba76b5263ee5f6b7
+SHA1: fb5a1d4d5d2e13d9933746c4372daa68d7ee2d9d
+SHA256: cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c
+SHA512: 73b464092b4251ff4da25949506b6d05649a63068e3bc0c125e55a838a6593413af9ee8362b5254e102f8a06c32cf0400722828518b401f90140373a2be365ab
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.4.3
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.4.3_iphoneos-arm64_20261209-0020_18e10513934b3ab83db2c4748477a9c9ef5a182edbc11d46a7423498d831437e.deb
+Size: 680480
+MD5sum: 7e3c328fc0aa430476043ee5fa9e961d
+SHA1: 108df9cd856a6579d31f73a24a53e2a332018cc4
+SHA256: 18e10513934b3ab83db2c4748477a9c9ef5a182edbc11d46a7423498d831437e
+SHA512: 099196bb944bf8aff04a0d57570ab3833b29b1beb7ee84dbc741f1f5dabb8f9775c67fa7c814dd513b9f89ab370a0163f948dc9724aea730e8441bf798326a39
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.0
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.0_iphoneos-arm64_20261209-0020_8d2b6f2ae4226c2a3190d1eb37c41e8ff74447b43a577840c127ccba60339e43.deb
+Size: 692728
+MD5sum: b969f2eb4ec32858df7eef9f634c1e27
+SHA1: aa14d38b228b573af10bfdba1fa241903cb8ae60
+SHA256: 8d2b6f2ae4226c2a3190d1eb37c41e8ff74447b43a577840c127ccba60339e43
+SHA512: 9ed08ab11be0e47e4ae5857335818188478a946ab144595c1dc08cc480f1356f6a5474b7ef85003f154576e481392f86b979130094a54abb44f6c9217f34c4b7
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.6
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.6_iphoneos-arm64_20261209-0020_c27dcdf7c405e2873621a7e2cb2848a5b6e6f7e6574c2e4b9ec8c0a6d767f3ff.deb
+Size: 739380
+MD5sum: 692af4c7ff2ec08fa28d0461ecfaf424
+SHA1: 057e13c2d2c96866c19db0536065f9a3800c19a7
+SHA256: c27dcdf7c405e2873621a7e2cb2848a5b6e6f7e6574c2e4b9ec8c0a6d767f3ff
+SHA512: 7ad7f2814a99f13c8488351b027bfe173dcd86b5e66697dcd4e82443a7df007458153038bea4246cae7ef20c97de300831410b3e35af76fc8119da98a05bad2d
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64_20261209-0020_5ff37f784bc6b2b0dbf8e40b6702c162ffd747e31f05e991fabac4dc26ae0f4e.deb
+Size: 745180
+MD5sum: d0cd831daf0ea13d5704e4d34fba7ef5
+SHA1: 81428d4b37fa87f71745e20e82a0fe93cc6d76c4
+SHA256: 5ff37f784bc6b2b0dbf8e40b6702c162ffd747e31f05e991fabac4dc26ae0f4e
+SHA512: d46c21b0d5fcecae6312df69d62d7c9e16f97965aed0440589fbe75745f29f40a428830a2fa2609d9e94cd28418366bfaffa4e3967db2d1936ac0749035a0079
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.4.3
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.4.3_iphoneos-arm64e_20261209-0020_3f51593e3af13b7fbd15a1474d7ed03f0c6418727354e5c8f44e1bc3d0f9b1ba.deb
+Size: 678864
+MD5sum: 40472da082e8ded6888dd2baf13dd7f3
+SHA1: 7e4aef85197e091d0db5830899a06a9c234f2c79
+SHA256: 3f51593e3af13b7fbd15a1474d7ed03f0c6418727354e5c8f44e1bc3d0f9b1ba
+SHA512: 8bf68f47d6f148ecb28105179079d8e1ba61a6030f4ae4d2e8a63ce968978358c51b69610475688eadba27c1cff0f48ea5c0ef433aa522727a120446b72da484
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.0
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.0_iphoneos-arm64e_20261209-0020_26e353c7c8b784383b3551517f6e5f29c52d493624db08530178097a2ad634e5.deb
+Size: 691380
+MD5sum: f35e881457a419464788c5fafb30a865
+SHA1: 021d99a8b159717887eabb297726c59ef80e2b98
+SHA256: 26e353c7c8b784383b3551517f6e5f29c52d493624db08530178097a2ad634e5
+SHA512: 558eb3c0306ebd63411e466ad1d29972e562473ea91e7402c7d107c9f2d346a6614fefc29d9ea727487282e2d8fe0cc3a42b65f1715805b80d4a7fa66f9ddf7b
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.6
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.6_iphoneos-arm64e_20261209-0020_eef9e9dc41f7ed74b28022d8d7ba9be54a2e5f0beaffef4d3fe1dfb46e5fc804.deb
+Size: 737692
+MD5sum: af79e56b2e62136dc71ab12135e6b37e
+SHA1: 5c8be99dff7fd4fe6e867ada38cd4f4fb0ec7f16
+SHA256: eef9e9dc41f7ed74b28022d8d7ba9be54a2e5f0beaffef4d3fe1dfb46e5fc804
+SHA512: 7a29a0ea811dc6c1777888081c38cfcf9790cf4717235bff6d0a1f1fbe7e8e4c72f3070863d3946c93532f8bc2ef2469717628b25f2d279d5af2efdcd32c3a81
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.8
+Priority: optional
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64e_20261209-0020_c5a5d85795908d0278cd86f6934537eb88868b2b0fb7f560ef2a2eedd3b7c789.deb
+Size: 744164
+MD5sum: b2165d50a1d64266c2ebe6400e65478c
+SHA1: e469e5991c6c8d89aafa55753b24d5b1c98904e5
+SHA256: c5a5d85795908d0278cd86f6934537eb88868b2b0fb7f560ef2a2eedd3b7c789
+SHA512: 14b2f9e6b985799060b37b8e35cc2b29eee6e041942d2c183790fbd380a2ed63df55dbbeaeb62e85c35d741547ee59ca744771258e332c4b97fef95b9ab18b51
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.randomiconsflip
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 172
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: net.limneos.randomiconsflip
+Replaces: net.limneos.randomiconsflip
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.randomiconsflip_0.1.1_iphoneos-arm64e_20261209-0020_e37192e968d41007ca34409920b54a1028f2a0eec6dcce7cefa4085496433837.deb
+Size: 33834
+MD5sum: 56ff2227ae9dd6ef31b5f3868ef63078
+SHA1: 7426a27f0b1ae564775ed6ae858ea7b5e100250d
+SHA256: e37192e968d41007ca34409920b54a1028f2a0eec6dcce7cefa4085496433837
+SHA512: 879f9d4e890248e81c95873104f3c0096a505ca702bf2a15dce1e0d922c1ace877371857647ef85994f8d91b15d8bc090b1373f9247d4b7dd8f8779a7e676bf2
+Description: Randomly animates one to three visible Home Screen icons per batch, including Rocket Launch and Slingshot. Swift-core rewrite for iOS 15 and later.
+Name: Random Icon Flip
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
+
+Package: com.tsangbaby.reynarddefault
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.reynarddefault_0.1.2_iphoneos-arm64_20261209-0020_362e3db91d48a1cfbcd282bad97146c6b97002f795bd5c947f37827e02a2edbf.deb
+Size: 6820
+MD5sum: dc99d67ef20d982087d6c2452e713cb0
+SHA1: 4ff7fe92ba20c040a0200f2c1c3a7173199f0353
+SHA256: 362e3db91d48a1cfbcd282bad97146c6b97002f795bd5c947f37827e02a2edbf
+SHA512: 20fe3a21aaf09d3ac2007a8020396567ff1f8396e5561db66ee4b6b2a98453f33f3708c00c921f23f9b2b6d9b657ea4519fdc439635902257d6f76240891cacc
+Description: Open web links in Reynard instead of Safari
+Name: ReynardDefault
+Author: Tsangbaby
+
+Package: com.tsangbaby.springanimation
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: 插件
+Maintainer: Tsangbaby
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.springanimation_0.0.2_iphoneos-arm64e_20261209-0020_88c905126497575e3f89459f8b6ccbf890d24bb911cd9ca0ebac09cfdd26b21d.deb
+Size: 2928
+MD5sum: 130d9d52dcee4d436150a133e054aa9c
+SHA1: a6a4346305fba0008d46944562fcbe41771559ee
+SHA256: 88c905126497575e3f89459f8b6ccbf890d24bb911cd9ca0ebac09cfdd26b21d
+SHA512: c5b4c37f12b1c18ee73aa4c532df89b73ec2f069520aabdba329881d648ad32efa94a3462bbfbd4fd0ef49f6a54e1d91adc7acfddb8acf0873ac72346e9d07cf
+Description: 神奇的交互动画
+Name: SpringAnimation
+Author: Tsangbaby
+
+Package: com.tsangbaby.statusbarspeed
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 524
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.squidforce.statusbarspeed
+Replaces: com.squidforce.statusbarspeed
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.statusbarspeed_1.1.8_iphoneos-arm64e_20261209-0020_219e79ee1a4f1d7ff14b0a3c2cf6749eab6c1e60330ebeb94074e1781e937924.deb
+Size: 102638
+MD5sum: c55514e2ea696ad655121af3e019a7cd
+SHA1: 2f70b8ae8fcb081e0d596ab373c4f4c326534a21
+SHA256: 219e79ee1a4f1d7ff14b0a3c2cf6749eab6c1e60330ebeb94074e1781e937924
+SHA512: bb58b6b9b2829662114e3f2959353a40cf7b073ef97412ea270c52d0eefb9aec6f4caa37329effc68611d5ce8022a178b29cab5849c7b88ecbfe1351f32bea3b
+Description: 状态栏网速，根据SquidForce的“状态栏网速/Status BarSpeed”逆向重写，适配ios15- ios17 系统。
+Name: StatusBarSpeed
+Icon: https://tsangbaby.github.io/Icon/StatusBarSpeed.png
+Author: Tsangbaby
+
+Package: com.tsangbaby.stayput
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.stayput_0.2.1_iphoneos-arm64_20261209-0020_20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035.deb
+Size: 35544
+MD5sum: f17b23aa368c1c9b53435036aa106c76
+SHA1: 5246def52fe1f2e5399280580dd89c65ed927dde
+SHA256: 20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035
+SHA512: 8c77835db2dc593cf66a7eaf6e9eb48941761c9faa13625aabf63ce78d45de7a99fc38435cd511c6fd0ba8ad896440a3e3f2d701481b0a3976cee156362bc9b8
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Name: StayPut
+Author: Tsangbaby
+
+Package: com.tsangbaby.stayput
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.stayput_0.2.1_iphoneos-arm64e_20261209-0020_34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa.deb
+Size: 35412
+MD5sum: 8571be7da65eceb84881ca425e6f48a8
+SHA1: 81e52526c1bb7bdd2b3ff09081ddaedc59515e4a
+SHA256: 34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa
+SHA512: 895886557bd3e1fe5dafe49e3d9cc6b31572f0878030757e4bb04ea805f6aa2be6cbd8e1e7ab05ef54f80f1c0031839e7dc04a5f0d0c43233dfd9e3e6656eac6
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Name: StayPut
+Author: Tsangbaby
+
+Package: com.tsangbaby.storeid
+Architecture: iphoneos-arm64
+Version: 0.3.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 396
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.storeid_0.3.2_iphoneos-arm64_20261209-0020_f2ab6c5e026bd1a23a21c77f69e197866f2a886442305970b1e6f899916f3e9b.deb
+Size: 64660
+MD5sum: 1625645b29799c6be7e2003dd5868df1
+SHA1: 5ee6317181024c8b0d6a11018c7e15860a118b7e
+SHA256: f2ab6c5e026bd1a23a21c77f69e197866f2a886442305970b1e6f899916f3e9b
+SHA512: 75e75102bc8fbd067be3532c9a971ef9ae7fc912e30e6278f00a9d1f4e5608aef1030caf0f855f6fcc2e065185620f4745d9e276bcddfdd7c38ded0e1182789e
+Description: Display and copy Bundle IDs on App Store product pages.
+Name: StoreID
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/StoreID.png
+
+Package: com.tsangbaby.storeid
+Architecture: iphoneos-arm64e
+Version: 0.3.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 396
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.storeid_0.3.2_iphoneos-arm64e_20261209-0020_ac7889a2ef1587b07389c7eb4d2012ca725a880826f694608ec2edcfe69d2b5e.deb
+Size: 64662
+MD5sum: 60726f6e498d67b3bfcfe40efbba5e8a
+SHA1: 6f684e042bf22eb2398566bc9f52cae292914847
+SHA256: ac7889a2ef1587b07389c7eb4d2012ca725a880826f694608ec2edcfe69d2b5e
+SHA512: b454bbf0f5b1cfdf698948f50e852676b258f07b4d4405d87ec3e35bf1a8f28195ef9ee9f8d4f5b63094fbb7182ac70c8b1fb812f2f9742e17768e6fe2c20ccc
+Description: Display and copy Bundle IDs on App Store product pages.
+Name: StoreID
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/StoreID.png
+
+Package: com.vita.wchook
+Architecture: iphoneos-arm64
+Version: 1.0-2
+Priority: optional
+Section: Tweaks
+Maintainer: vita
+Installed-Size: 240
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64/com.vita.wchook_1.0-2_iphoneos-arm64_20261209-0020_fc89299668f6e5dc4e2468c85d5f3b1202697b8dcf5b6bcfe9aa163892305dfd.deb
+Size: 31814
+MD5sum: b6af340533f4795baeee78fc4dfae4e9
+SHA1: d5ec00c92a79ab23d7487ea3e37157f728458829
+SHA256: fc89299668f6e5dc4e2468c85d5f3b1202697b8dcf5b6bcfe9aa163892305dfd
+SHA512: 31a8bc29d013ddd2a13f878c643b454027d8407944933ac2c611dac30e6473c98f8f25ff64f69b90dffa8910f29d5c8489ce49628e6da8b07ac694582ab1f163
+Description: 微信功能扩展
+Name: WCHook
+Author: vita
+
+Package: com.vita.wchook
+Architecture: iphoneos-arm64e
+Version: 1.0-2
+Priority: optional
+Section: Tweaks
+Maintainer: vita
+Installed-Size: 240
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.vita.wchook_1.0-2_iphoneos-arm64e_20261209-0020_b8c2c2ec75b9e91e2edc7c2f3dd70ed5af6877661f05e0b07e71b029bdc10b57.deb
+Size: 31748
+MD5sum: 9265dac7f658a26fef4a5d7e800092b6
+SHA1: e940ea51e6ee0312ce7758119c9bbc768f9c828c
+SHA256: b8c2c2ec75b9e91e2edc7c2f3dd70ed5af6877661f05e0b07e71b029bdc10b57
+SHA512: 652e39be4f6fbe08be96f871bce6e0fbf0551d9312eec7836b5d49d92bb997c75e2fb0ed1f0e7cfe9d147d875f316936e23e8dbe8a7038f118fb48c594f7cf03
+Description: 微信功能扩展
+Name: WCHook
+Author: vita
+
+Package: com.xybp888.noapplemobilerepair
+Architecture: iphoneos-arm64
+Version: 0.0.1-103
+Section: Tweaks
+Maintainer: xybp888
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64/com.xybp888.noapplemobilerepair_0.0.1-103_iphoneos-arm64_20261209-0020_8c613dc1a934db0b5a43dd502c5b060ef8258d4be86c097dc31d80d439248937.deb
+Size: 11244
+MD5sum: de083109758283731a20a52d437f4803
+SHA1: 39f7296d3f128fa8a541ed5ca7dc25968aa5e468
+SHA256: 8c613dc1a934db0b5a43dd502c5b060ef8258d4be86c097dc31d80d439248937
+SHA512: e4063c42ea50dccf257e761773a3ee4de165ebbae81874df9f9e70540d559fc46a5bf18deb9b1ca29f20b93a5b5e23538d1efe38a8a36ecf2eb8979d17cf6420
+Description: No Apple MobileRepair
+ (禁止在设置页面显示维修记录,例如更换电池的提醒,屏幕等)
+ 本插件免费使用,安装即可生效,无设置!
+ 本插件在 16.5 多巴胺越狱环境下测试通过,其他系统自行测试
+ 1.更换第三方电池后，开启显示正常电池健康值。
+ 2.屏蔽关于本机显示未知部件记录。
+ 3.屏蔽设置显示红1以及电池更新提醒信息。
+ 4.屏蔽设置系统OTA 升级显示红1提醒信息
+Name: No Apple MobileRepair
+Author: xybp888
+Depiction: https://apt.htv123.com/view/159
+SileoDepiction: https://apt.htv123.com/sileo/159
+
+Package: com.xybp888.noapplemobilerepair
+Architecture: iphoneos-arm64e
+Version: 0.0.1-104
+Section: Tweaks
+Maintainer: xybp888
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.xybp888.noapplemobilerepair_0.0.1-104_iphoneos-arm64e_20261209-0020_e626d32305800f570b2c693d354fc6e8db605f2509c91050ef7ad566b138199c.deb
+Size: 11024
+MD5sum: ebd665199cdf76ddebe0092fe2e6b300
+SHA1: c32678f2f03a3b91a74dab9f5813cb99c01b6e25
+SHA256: e626d32305800f570b2c693d354fc6e8db605f2509c91050ef7ad566b138199c
+SHA512: 16681d0e2c2097377c42eba8cc0f6226b3fdc2d849452d2f58735ac03defceb902471fe138403eb45e8f59b5e0c2c49c60298e3d29a185df99e5a9a7a336289b
+Description: No Apple MobileRepair
+Name: No Apple MobileRepair(RootHide)
+Author: xybp888
+Depiction: https://apt.htv123.com/view/185
+SileoDepiction: https://apt.htv123.com/sileo/185
+
+Package: dev.traurige.batterybuddy
+Architecture: iphoneos-arm64
+Version: 1.3.5
+Section: Tweaks
+Maintainer: Traurige <hello@traurige.dev>
+Installed-Size: 432
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Filename: ./debs/iphoneos-arm64/dev.traurige.batterybuddy_1.3.5_iphoneos-arm64_20261209-0020_cea8011dad5fd1ca482a89d34a08e6aed67b711eae7a009a23c18ce3e3c7fdd0.deb
+Size: 37604
+MD5sum: fa3e2d45d091aacdc66b44b47a50b744
+SHA1: d09bdaadf4261625ff3295a0bcb25371976d59d4
+SHA256: cea8011dad5fd1ca482a89d34a08e6aed67b711eae7a009a23c18ce3e3c7fdd0
+SHA512: 921567a7d571f4ec05e44cbec6c8144f90e971e0539d68d4f3c538e9f9c91c3d2fbb309e83e64b6f3c32e6e1fed7075213165c372b750a65b6dd32ebc0914c6e
+Description: Battery indicator, but cute
+Name: BatteryBuddy
+Author: Traurige & neilsardesai <hello@traurige.dev>
+
+Package: ellekit
+Architecture: iphoneos-arm64e
+Version: 1.2
+Priority: optional
+Section: Tweak Injection
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Breaks: com.opa334.libsandy (<= 1.1.6-3)
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/ellekit_1.2_iphoneos-arm64e_20261209-0020_3f05acea159f0afe6295ae3da3f3cda56958bcff33a6a9abcbbf83ebc6abaa2c.deb
+Size: 143768
+MD5sum: 22abcac3a5f481f54e55b5d56a145c4e
+SHA1: d31199f7a2175e3547dfdd3d69eea4916f072cc7
+SHA256: 3f05acea159f0afe6295ae3da3f3cda56958bcff33a6a9abcbbf83ebc6abaa2c
+SHA512: 9c6ecd5740cd6ae6b5e48cdc49ac8e21ac321b42ed7b873964fc770cd82b51574f7d0bebc20d6d1de6cb849a592909beff6267b5c57f23e2bf6da1daf2e146a4
+Description: ElleKit tweak injection libraries and loader
+Name: ElleKit
+Author: Evelyn
+Icon: https://ellekit.space/logos/logo.png
+
+Package: jp.r-plus.doublecut
+Architecture: iphoneos-arm64
+Version: 0.8
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 348
+Depends: mobilesubstrate, firmware (>= 7.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/jp.r-plus.doublecut_0.8_iphoneos-arm64_20261209-0020_105aac71c25e5ee4dd33ecbac93e0d971ea0c1a0663fd02cacd66394e9f16e3b.deb
+Size: 17762
+MD5sum: 5697a1bf4eff6b7d31dda6bc1719854d
+SHA1: c23cfa40d478f28356e6f1a2ebbbfc11e1b9020a
+SHA256: 105aac71c25e5ee4dd33ecbac93e0d971ea0c1a0663fd02cacd66394e9f16e3b
+SHA512: 427e387208d3ac926d100ab161856e95a60b228d6a018f9d77a084c4991ba19458eeca5b60ce15ad45b477f557ce9320a8be26b3b5b211e085a9a0b2d736a1a3
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=doublecutDp
+Description: DoubleTap/TripleTap/LongPress key to insert arbitrary text.
+Tag: purpose::extension
+Name: DoubleCut
+Author: r_plus <anasthasia.r+doublecut@gmail.com>
+dev: rplus
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=doublecutDp
+Icon: file:///Library/PreferenceBundles/DoubleCutSettings.bundle/DoubleCut@2x.png
+
+Package: libflex
+Architecture: iphoneos-arm64e
+Version: 4.7.1
+Section: Tweaks
+Maintainer: Tanner Bennett <tannerbennett@me.com>
+Installed-Size: 5412
+Pre-Depends: firmware (>= 9.0)
+Depends:
+Filename: ./debs/iphoneos-arm64e/libflex_4.7.1_iphoneos-arm64e_20261209-0020_b9d87d7644e7920450bbba8c4b397b139aaf41bdbfbae6365ee1fc88c580f717.deb
+Size: 1317062
+MD5sum: 09f9fe256bcf4174c642a471d405ccd5
+SHA1: 8f0839c96f28e26ceca4a586d8636d1d89f106a2
+SHA256: b9d87d7644e7920450bbba8c4b397b139aaf41bdbfbae6365ee1fc88c580f717
+SHA512: 1d9714a4f8beeedae87ad2f0056532178f8c3079536d8d7fac4d7f1fd4a0af20bcdc961ad6112579f9b351c0a409263baa15333754f797dca941f2fe4aa9efe7
+Description: A library for Flipboard Explorer.
+Name: libFLEX
+Author: Tanner Bennett <tannerbennett@me.com>
+Depiction: https://nscake.github.io/package.html?package=libflex
+SileoDepiction: https://nscake.github.io/depictions/libflex.sileo.json
+
+Package: netskao.BlockAppsCreateAlbum-rootless
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 19660
+Provides: netskao.BlockAppsCreateAlbum-rootless
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: netskao.BlockAppsCreateAlbum-rootless
+Replaces: netskao.BlockAppsCreateAlbum-rootless
+Filename: ./debs/iphoneos-arm64/netskao.blockappscreatealbum-rootless_1.1.2_iphoneos-arm64_20261209-0020_b1d2d1422cabd948df35fe861eed0dda7905e512ecb1c1ace66937ad8832d837.deb
+Size: 4492
+MD5sum: c526726b17a138f12aa7326637d1a96b
+SHA1: 984d36bf3113ac3fc5fe200c4068942fa0816261
+SHA256: b1d2d1422cabd948df35fe861eed0dda7905e512ecb1c1ace66937ad8832d837
+SHA512: 9b11591ad2883b553002ca781de436421d23bb9091604c1b7cc9a40fcb26264790de699928fa701a6e37e0d5013122602fe2154dc56ecd3b36d2829e12666cc4
+Description: 阻止应用程序创建自己的相册
+Name: BlockAppsCreateAlbum-Rootless
+Author: Netskao
+
+Package: netskao.batterypercentx-rootless
+Architecture: iphoneos-arm64
+Version: 1.1-1
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 168
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64/netskao.batterypercentx-rootless_1.1-1_iphoneos-arm64_20261209-0020_b935f4d841fda75a51f5b81594a505b028d25f4ba957196db1af03b82b5a4bb7.deb
+Size: 5862
+MD5sum: 5a8f95314d363a17a3794e5f262efb6e
+SHA1: 5541e93791e0765be06db27271aaf63cd18d08d4
+SHA256: b935f4d841fda75a51f5b81594a505b028d25f4ba957196db1af03b82b5a4bb7
+SHA512: 0454fc1bf7329823884d6c1179099bc0fa3327d5058f0c76cf15536b1a97052c85080e364c19f2cbbe7ff2d5619d5d6179e93786c428e4b5002f1375d0555775
+Description: BatteryPercentX启用系统原生电池百分比，加深边框颜色，加深充电时电池颜色
+Name: BatteryPercentX-Rootless
+Author: Netskao
+
+Package: netskao.lowpowerbannertips-rootless
+Architecture: iphoneos-arm64
+Version: 1.1-3
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 200
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/iphoneos-arm64/netskao.lowpowerbannertips-rootless_1.1-3_iphoneos-arm64_20261209-0020_dedf2a2645ca6bb744808482587d2845bc08401eedb42f41f36999d488ec64be.deb
+Size: 14568
+MD5sum: 6dee9874b932b9293001eb3a4a30641d
+SHA1: 87c50e751734c26f92a4da9caf4d1da065835707
+SHA256: dedf2a2645ca6bb744808482587d2845bc08401eedb42f41f36999d488ec64be
+SHA512: 429559ec675cb9da4af1d761b619493106e5732d51c17f52f67867433c4e6aa855d6682afebb3ee13092d83b1366138799ea5fdb436d2d9014a47e3ad4d8e14b
+Description: 将低电量弹窗改为横幅提示样式
+Author: Netskao
+Name: LowPowerBannerTips-Rootless
+
+Package: netskao.wcpureextension-rootless
+Architecture: iphoneos-arm64
+Version: 4.2-6
+Section: Netskao-Tweaks
+Maintainer: Nets
+Installed-Size: 19660
+Provides: netskao.wechatpurification-rootless
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: netskao.wechatpurification-rootless
+Replaces: netskao.wechatpurification-rootless
+Filename: ./debs/iphoneos-arm64/netskao.wcpureextension-rootless_4.2-6_iphoneos-arm64_20261209-0020_782495b8550e9f2907f9b28b39e646366c65e47caba669b644bfe29b45d84099.deb
+Size: 7084312
+MD5sum: f791bf4a3121e554efc646ba61e43dd5
+SHA1: 08739ed8b86bfb0480c2a5ee0941483bc0241b9a
+SHA256: 782495b8550e9f2907f9b28b39e646366c65e47caba669b644bfe29b45d84099
+SHA512: e4a3b0e001a64e9de40488fdf642cda77f69699213a5d4d35fe94659f946835d5739e3d36d20e0604bf67a8cad0d3b3400059047c5a181e0dfb64299d5a06916
+Description: 微信净化，还原聊天本质，干净的微信给你，仅支持8.0.29及以上版本，设置位于微信-设置
+Name: 微信净化-Rootless
+Author: Netskao
+
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-35
+Priority: optional
+Section: Tweak Injection
+Maintainer: Doimty
+Installed-Size: 648
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: ./debs/iphoneos-arm64e/org.coolstar.libhooker_1.6.9-35_iphoneos-arm64e_20261209-0020_a1dc9cb6eafac6c080567359a7066b24e2281b153b5a4813f8da93457f47401e.deb
+Size: 54702
+MD5sum: 9e52215f8b0c9381c64f26182408e45d
+SHA1: e4259e78cc85bed880adf5fa83f0f4309af7200d
+SHA256: a1dc9cb6eafac6c080567359a7066b24e2281b153b5a4813f8da93457f47401e
+SHA512: 996f5d4b7c39246a768817a8f42d4ea21321419ba1df3d890a9ffa80faadeb25bfa47cb7500f5f0c3053f99406ef328a82f540c7db80c899bb45daca6769c547
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Name: libhooker
+Author: CoolStar (libhooker), Doimty (roothide port)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: ./debs/iphoneos-arm64e/org.coolstar.libhooker-configurator_1.5.2_iphoneos-arm64e_20261209-0020_ae6a04f236c15514dea2a49edab2a043156b267c241912b219310985da48d05f.deb
+Size: 299568
+MD5sum: d7b433dad6d04fa15676530da6afe650
+SHA1: ab6ef1b57f0d2fbf648946e0c7f02909d5a8075f
+SHA256: ae6a04f236c15514dea2a49edab2a043156b267c241912b219310985da48d05f
+SHA512: 587bc089393719d2918d5069d4ffcee037fc7099de066542709a7df886a71cff534c3d3717fecc7c31c5ad6b1a1991a428637606477b62c88a41ba7ceecc95c9
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+
+Package: ws.hbang.common
+Architecture: iphoneos-arm64
+Version: 2.0
+Section: Development
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Installed-Size: 3132
+Depends: firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/ws.hbang.common_2.0_iphoneos-arm64_20261209-0020_67338fa3f52951d5cbb900e8582e15dfff5964104bf627643bfe3901cda69652.deb
+Size: 198906
+MD5sum: b41babea6af14166166ac70da0d472bb
+SHA1: d7703febee3eaea3b1319d18cff7c7d59a9af2ab
+SHA256: 67338fa3f52951d5cbb900e8582e15dfff5964104bf627643bfe3901cda69652
+SHA512: b6a7f0755d627ae955dc272db7142a373cb07a879ddabd24476e389757425bd174113eac972acb6ea9eaa3481c302f4822dcbbfe82f04fa622d0591d7076eaed
+Description: Support library for tweaks
+Tag: role::developer, compatible_min::ios15.0
+Name: Cephei Tweak Support
+Author: HASHBANG Productions <support@hbang.ws>
+Icon: https://img.chariz.cloud/icon/cephei/icon@3x.png
+Depiction: https://chariz.com/get/cephei
+Support: https://hashbang.productions/support/
+
