@@ -784,6 +784,22 @@ Description: AutoScroll scroll behavior tweak for RootHide.
 Name: AutoScroll
 Author: Tsangbaby
 
+Package: com.tsangbaby.autoscroll
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Maintainer: Tsangbaby
+Installed-Size: 76
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.autoscroll_0.0.5_iphoneos-arm64e_20261209-1239_e156397feceabc4860680fed2cbf5546ced7f7a84933a02873676cfc82ebabc7.deb
+Size: 9746
+MD5sum: 58bf254ca0434447e641339e9e37b1d2
+SHA1: 6c47720417c4f5f59210e1a22bcbd586f061a7fb
+SHA256: e156397feceabc4860680fed2cbf5546ced7f7a84933a02873676cfc82ebabc7
+SHA512: 9429a7d19cfa183ef59d8bb44f99be4186a0cfcee5040f3ae54be237669c0a26655b364e0e0b82af0d9fa715b36153d55912c63a12021a099bc8e943254f8564
+Description: AutoScroll scroll behavior tweak for RootHide (UIScrollView + Telegram/Swiftgram CoreList).
+Name: AutoScroll
+Author: Tsangbaby
+
 Package: com.tsangbaby.copylite
 Architecture: iphoneos-arm64e
 Version: 1.8.6
@@ -1301,6 +1317,43 @@ Description: Display and copy Bundle IDs on App Store product pages.
 Name: StoreID
 Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/StoreID.png
+
+Package: com.tsangbaby.swifgramnoupdate
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.swifgramnoupdate_1.0.1_iphoneos-arm64e_20261209-1239_78d786e793ffdd771ad23e40b1dd22ba2a06fbbcceacbbc7e3da75861214108f.deb
+Size: 3996
+MD5sum: 0b5918d87dbcd5ce530cb6d24f23cd5b
+SHA1: 938eba80b0608ac5c3204635de8241a33dfb70eb
+SHA256: 78d786e793ffdd771ad23e40b1dd22ba2a06fbbcceacbbc7e3da75861214108f
+SHA512: d8b2484cf1c9caefad1a881e8316e20b01bd22c779157ecc064b1f09092ff5755e4da0e90165a684c8477c1759259459fb5eda508df062390dcdeb93684b56f7
+Description: Remove the "Update Swiftgram" announcement card from the Swiftgram chat list (tested target: Swiftgram 12.2.3)
+Name: SwiftgramNoUpdate
+Author: Tsangbaby
+
+Package: com.tsangbaby.tgglassoff
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.tgglassoff_1.0.9_iphoneos-arm64e_20261209-1239_9bcad10642a12d86100cc43da4f7de466230e139bdad2ca7397615f49e424a6a.deb
+Size: 23404
+MD5sum: bddc65ad19b6c2d334c01c346dbaec45
+SHA1: 919b1b4408f02f35ec65d4bc0c23e344f627306f
+SHA256: 9bcad10642a12d86100cc43da4f7de466230e139bdad2ca7397615f49e424a6a
+SHA512: 884c2e25be37e7d198fb3ec7283813dacd39f13746b5540f44f3cb2df721247c44f5da56ecffde5907e114d25610cdd89b535c3c5511dd84dc07327615fc7b23
+Description: 关掉 Telegram / Swiftgram 液态玻璃实时模糊，找回 12.2.3 的流畅；Swiftgram 可选去广告。
+ - 标签栏、输入栏、按钮、菜单的玻璃改为跟随主题的静态底色
+ - 列表上下边缘的渐变模糊一并关闭
+ - 摇一摇：开关、帧率显示、复制状态
+ - 适配 iOS 15–26（LegacyGlassView 路径），仅供本人学习交流使用
+Name: TGGlassOff
+Author: Tsangbaby
 
 Package: com.vita.wchook
 Architecture: iphoneos-arm64
