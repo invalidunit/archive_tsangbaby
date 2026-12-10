@@ -841,6 +841,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3192
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.galaxy_1.1.0_iphoneos-arm64_20261210-1932_fef9db237689f6ef02b1b2b36b107bc406403475f62f50a8ff4a86d9e2ff80f1.deb
+Size: 772278
+MD5sum: cd1ad998a027ba265f1a8162b1737bb4
+SHA1: 01ea3f1be94f6900f10cb7873846f4d630a4055f
+SHA256: fef9db237689f6ef02b1b2b36b107bc406403475f62f50a8ff4a86d9e2ff80f1
+SHA512: b8f15be9a00319ddb6796c1c8442f4790484413d69234d59cd4a0fc29ae344b197243bcc67ce7ba4c2d82d99ccbecda8eeb41470969d04b31093dc68dc7eb414
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.9.17
 Section: Tweaks
@@ -853,6 +872,25 @@ MD5sum: fa8ef62195fc7098ce8aa672e6ef3835
 SHA1: 75c1bea84407b919b585bbbabde0dd293a524464
 SHA256: 7f91aa900d9d803160019321bf53d033024146a3fcdc2a2cfd090c05928e9c0c
 SHA512: af05136fe2e929d5cd1d4e3b19ada1dfc16777a11d5b825eb44201a692d04b5b216057ee14a1f92b31bd0d9c68fd1599eceaf22a986ae9ed6fb8679f48206de9
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3192
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.1.0_iphoneos-arm64e_20261210-1932_e07c1b03dfc6082f2aca1646d1030591392c4bdc4f337ecf71be2a773e5190e9.deb
+Size: 773128
+MD5sum: f7f1f2b6685190981da465cbb9a0f9f8
+SHA1: 68dbd2e358faddbb505f270fa06ab2c425aa3f40
+SHA256: e07c1b03dfc6082f2aca1646d1030591392c4bdc4f337ecf71be2a773e5190e9
+SHA512: 2467dd640a976f46e5b5bd3e84dc1dcaebdbcd83cb6dc9ff1a356276cb0122ef5e49bf9daf5ec501a00b8b8fd76582060036a6505d2daec2b6dd769632fac804
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -1225,6 +1263,23 @@ SHA256: 88c905126497575e3f89459f8b6ccbf890d24bb911cd9ca0ebac09cfdd26b21d
 SHA512: c5b4c37f12b1c18ee73aa4c532df89b73ec2f069520aabdba329881d648ad32efa94a3462bbfbd4fd0ef49f6a54e1d91adc7acfddb8acf0873ac72346e9d07cf
 Description: 神奇的交互动画
 Name: SpringAnimation
+Author: Tsangbaby
+
+Package: com.tsangbaby.springdance
+Architecture: iphoneos-arm64e
+Version: 2.4.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.springdance_2.4.0_iphoneos-arm64e_20261210-1932_afd86af1ea5ae910f7fa758844e15f3b915dab96afbce2f33fd497e6dfdd6b6e.deb
+Size: 114308
+MD5sum: be7ce8ad7ff4ac1765f044b5e8958b81
+SHA1: dc61b9cde0fe65ddde3eb2b079333a5663110aeb
+SHA256: afd86af1ea5ae910f7fa758844e15f3b915dab96afbce2f33fd497e6dfdd6b6e
+SHA512: a0621feae080dfa9d290525f8b379336df8145f4f359cbbdc48cfb59561f23158a6e6bde9e6c29ccba8f87f3b82f13b306ce258337ac2aa70358668b176e980b
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Name: SpringDance
 Author: Tsangbaby
 
 Package: com.tsangbaby.statusbarspeed
