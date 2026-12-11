@@ -931,6 +931,23 @@ Description: 调整系统键盘按键圆角，让键盘外观更加圆润、简�
 Name: 系统键盘圆角
 Author: Tsangbaby
 
+Package: com.tsangbaby.kbrc
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 204
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.kbrc_1.3.0_iphoneos-arm64e_20261211-1009_8e48d43f30ea7c5f9c4c6dbad11d4fbf1cbd4fab65a37df4202bad3142da3146.deb
+Size: 16790
+MD5sum: c224af3ddf33948cbc05b9a70f0a5f36
+SHA1: 276d519520ae87904b781615643657cb01999b15
+SHA256: 8e48d43f30ea7c5f9c4c6dbad11d4fbf1cbd4fab65a37df4202bad3142da3146
+SHA512: 8174c160fdecf790d4dd7b85318b9ed8ce87bf55d11f26ea1875eff6b5c87408b0e9857a7fe8b5fd432387b9a95550a1397320a77955c65e05bd4ef36175f3e5
+Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。
+Name: 系统键盘圆角
+Author: Tsangbaby
+
 Package: com.tsangbaby.lecard.wuyu
 Architecture: iphoneos-arm64
 Version: 991.1.10
