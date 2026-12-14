@@ -18,6 +18,23 @@ Author: Domo, SXX
 Icon: https://apt.002599.xyz/web/icon/cn.zqbb.ccatop.png
 SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
 
+Package: com.25mao.wcplugins.rootless
+Architecture: iphoneos-arm64
+Version: 1.0.11
+Section: Tweaks
+Maintainer: developer
+Installed-Size: 276
+Depends: ellekit (>= 1.0)
+Filename: ./debs/iphoneos-arm64/com.25mao.wcplugins.rootless_1.0.11_iphoneos-arm64_20261214-1532_ac4cb71b2cbbbf869eca550778b55f05276c793b4c43dfa1721d9ff6b2347d49.deb
+Size: 56626
+MD5sum: ba5979a58784c8266b44801adb132794
+SHA1: 61848444b264391ff26874db3b1e22f95e956d51
+SHA256: ac4cb71b2cbbbf869eca550778b55f05276c793b4c43dfa1721d9ff6b2347d49
+SHA512: 45486c1a503f513e1e36050950b45b7c235fb7ebfa4f83935789c35d253544b832277a4e3bdc40054f00f67b9e4faafc8d23625c9fc1bd38fcb8130dd8ffc1aa
+Description: 微信插件管理器：接管原生插件页，提供插件注册/列表/开关
+Name: 微信插件管理-Rootless
+Author: developer
+
 Package: com.82flex.unseen
 Architecture: iphoneos-arm64
 Version: 0.0.2
@@ -444,6 +461,24 @@ Description: enable screen recorder always work even on lock screen
 Name: RecordAnywhere
 Author: Muirey03 & lclrc
 
+Package: com.m4fn3.k2gecamen
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: mafu
+Installed-Size: 18068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/iphoneos-arm64e/com.m4fn3.k2gecamen_1.1.3_iphoneos-arm64e_20261214-1532_24f6d438326fedfc828993830080bc4b3d8ea5c339dbfd9fac046dcaf33155b3.deb
+Size: 3523480
+MD5sum: 70d55ae4d6f5d62184b600a183095bc1
+SHA1: 4b6df3479ba11cffd6a525fd82c9e21362e43481
+SHA256: 24f6d438326fedfc828993830080bc4b3d8ea5c339dbfd9fac046dcaf33155b3
+SHA512: ebc1757f7e4ef629746bf0625dc42b87e155b31d21f2df0a545aaf1493299997dab69f3ccd32ebb313d998b2944dede9b7d3ea96724db2c4199b49b1800c99a3
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Name: K2gecamen
+Author: mafu
+Icon: https://m4fn3.github.io/repo/web/images/K2gecamen.png
+
 Package: com.netskao.injectipa
 Architecture: iphoneos-arm64
 Version: 1.5-5
@@ -860,6 +895,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3212
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64_20261214-1532_73062759dab001f2f6579e1b72de7faad6f11ac181cd9e005b9234fc4d79c261.deb
+Size: 796810
+MD5sum: 3d0d5deb5642f71d20a9203d3c99efc2
+SHA1: 3fabaeaca706387c967aa1492f1c24ea89a42c42
+SHA256: 73062759dab001f2f6579e1b72de7faad6f11ac181cd9e005b9234fc4d79c261
+SHA512: 0ca7b802ed164be36f65cb8189966348de30b1ba9e314e36d17907f944d9c9eaea5971a43120dde75752230615f01f84a8d0d269787b73a82ce782cb33b7558f
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.9.17
 Section: Tweaks
@@ -891,6 +945,25 @@ MD5sum: f7f1f2b6685190981da465cbb9a0f9f8
 SHA1: 68dbd2e358faddbb505f270fa06ab2c425aa3f40
 SHA256: e07c1b03dfc6082f2aca1646d1030591392c4bdc4f337ecf71be2a773e5190e9
 SHA512: 2467dd640a976f46e5b5bd3e84dc1dcaebdbcd83cb6dc9ff1a356276cb0122ef5e49bf9daf5ec501a00b8b8fd76582060036a6505d2daec2b6dd769632fac804
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3212
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.2.0_iphoneos-arm64e_20261214-1532_34afc9c3422df23fc73933b076ae45303ed95dac4afb9bed756c445b1ec565e4.deb
+Size: 796746
+MD5sum: 9545d5c27c3ddf8aa01135113e061aee
+SHA1: 0cc46492e9c68ff646c5c03d7b22a037ba280e1b
+SHA256: 34afc9c3422df23fc73933b076ae45303ed95dac4afb9bed756c445b1ec565e4
+SHA512: 63b2db3445e20e4bfe96b2bad2c8afcb5c15202198aaf4abfc212a8b22916203d2b29b4206d2fb824712735eb18113eeb47b5eb6a1c09c3467a6a731a7cebcb8
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -1041,6 +1114,26 @@ SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depictio
 Icon: https://tsangbaby.github.io/Icon/PP.png
 
 Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.pp_1.1.8_iphoneos-arm64_20261214-1532_f5021df6b03b2ceb0802e2030287430af44c52d61d0a55a555831ef6d04972bf.deb
+Size: 107112
+MD5sum: a73d1f980414e13e95a439e51fb1a780
+SHA1: f3627b9fd7d8ccc7f3d6a78e309658b18835230c
+SHA256: f5021df6b03b2ceb0802e2030287430af44c52d61d0a55a555831ef6d04972bf
+SHA512: 19676a302e4d4efce54789a49fff7129e93605f74ce6a97860ad6fbfb5f421ffd7b75db80479c2e2581fff379354ea5b4417557b8bfeddb76af86304c7353bd0
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
 Architecture: iphoneos-arm64e
 Version: 1.1.7
 Section: Tweaks
@@ -1054,6 +1147,26 @@ MD5sum: f9a13eacf0b714a3ba76b5263ee5f6b7
 SHA1: fb5a1d4d5d2e13d9933746c4372daa68d7ee2d9d
 SHA256: cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c
 SHA512: 73b464092b4251ff4da25949506b6d05649a63068e3bc0c125e55a838a6593413af9ee8362b5254e102f8a06c32cf0400722828518b401f90140373a2be365ab
+Description: Beautiful battery but pp.
+Name: PP Battery
+Author: Tsangbaby
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+
+Package: com.tsangbaby.pp
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.pp_1.1.8_iphoneos-arm64e_20261214-1532_eb3e89099f9eb34b37454aa04001bd7c7277e725490b0b7da34c787c40c7b5d7.deb
+Size: 105472
+MD5sum: 510b80267f35d2efde801fdd2c0545a2
+SHA1: 937e6d0e1262e1c949464a50b9c1f1b569d814af
+SHA256: eb3e89099f9eb34b37454aa04001bd7c7277e725490b0b7da34c787c40c7b5d7
+SHA512: cb727fa38ecba9469e4c2ed9cc73ed00139e9fc3a4a43216d4844f07a16c3891ce71157196a1a191ba4e03b0540cf1ba95e35c9224727004a19deac5ed9e37ef
 Description: Beautiful battery but pp.
 Name: PP Battery
 Author: Tsangbaby
@@ -1310,6 +1423,27 @@ Name: Random Icon Flip
 Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
+
+Package: com.tsangbaby.recorddot
+Architecture: iphoneos-arm64e
+Version: 0.3.5
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 672
+Provides: com.nightwind.recorddot
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.recorddot
+Replaces: com.nightwind.recorddot
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.recorddot_0.3.5_iphoneos-arm64e_20261214-1532_314861096b897288de55a1ef55e93814e00cc8943f9c195b1108f4c354c13e11.deb
+Size: 249192
+MD5sum: 9dcdc59e290f4b95acac36c59866af30
+SHA1: 7c0dc66b5e2bf9aa0d568a801e30b6df4dc90389
+SHA256: 314861096b897288de55a1ef55e93814e00cc8943f9c195b1108f4c354c13e11
+SHA512: 70db1beffdab7a90075bff570334ef40c8ef649a41ade452d456795edff4aa6dc6408f2db5bc4041e63bb8486ec298386b6a279e912214cde2ca8b3d5f5e8fb1
+Description: Make your screen recording pill a dot.
+Name: RecordDot
+Author: Tsangbaby
+Icon: https://github.com/Tsangbaby/RecordDot/blob/main/recorddotprefs/Resources/icon@3.png?raw=true
 
 Package: com.tsangbaby.reynarddefault
 Architecture: iphoneos-arm64
