@@ -1131,6 +1131,23 @@ Description: AppLecard默认值恢复工具,无限安全模式安装恢复。
 Name: AppLecard Special
 Author: Crassna
 
+Package: com.tsangbaby.merrychristmas
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.merrychristmas_0.2.1_iphoneos-arm64e_20261220-1915_ecb4d192bbd541141ce76cc6e6191ad9f2142ae90046fa992cc20abc88c584ce.deb
+Size: 83344
+MD5sum: 3fa9a1341a800a2aa7e1a127d5767d75
+SHA1: 82c53a4fe29480859c60dabfa527036bd6add19b
+SHA256: ecb4d192bbd541141ce76cc6e6191ad9f2142ae90046fa992cc20abc88c584ce
+SHA512: 6c1ba642d67eca25afd83cea91274df5747fd59305b713de43adf81c9582ed72f9fa22aa883217f8b92986dfd84f506bd0f23104520e0b8893b0f05af130acf7
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Name: MerryChristmas
+Author: Tsangbaby
+
 Package: com.tsangbaby.ntfy
 Architecture: iphoneos-arm64e
 Version: 1.0.5
