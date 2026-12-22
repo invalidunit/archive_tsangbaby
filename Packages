@@ -1132,6 +1132,25 @@ Name: AppLecard Special
 Author: Crassna
 
 Package: com.tsangbaby.merrychristmas
+Architecture: iphoneos-arm64
+Version: 0.6.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64_20261222-0351_5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939.deb
+Size: 175608
+MD5sum: 2a0b602a8493ed762acb59d5fdce564f
+SHA1: 83c2302017551e4be4169ab8bb2a816a21b30f07
+SHA256: 5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939
+SHA512: 29d90f57a6ef43d15d587fe95cbea1729150dd201ba735512c074710dc2786af228f13ac1cf62d71fe0b7b050ff906ae04f8ecdfe976d39c67bca452b91608db
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Name: MerryChristmas
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
 Architecture: iphoneos-arm64e
 Version: 0.2.1
 Section: Tweaks
@@ -1160,6 +1179,25 @@ MD5sum: 81842acfd25822791c63fce7bb60ac6d
 SHA1: dcbe669ffb8a697e0c6954b7e3711360cc328771
 SHA256: cf6fea293cb49b766cbb489cd46e403e13c98da9149913410cd850e6057f22a1
 SHA512: acbb656b433994eac313b36bf622574a5b73f22ddf246cef642c3061ed01506475358946840a62f36dc63547a73760e278762094d6040e19698dc59a4458172a
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Name: MerryChristmas
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Architecture: iphoneos-arm64e
+Version: 0.6.0
+Section: Tweaks
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64e_20261222-0351_081c82c3075a596df24260ca50d55d817fa5c1621337d2ebd010d563b63c3d3a.deb
+Size: 112376
+MD5sum: 77342c78ca70e1ced4f41f49ae93374f
+SHA1: f4d77d8d81ca2e32f919682b5c70d5879f2dce85
+SHA256: 081c82c3075a596df24260ca50d55d817fa5c1621337d2ebd010d563b63c3d3a
+SHA512: e95276a1b1e9f22416eddcc9d7a47538abe2014aa2f448ec2550837b2e0091f171e847ca2306cea31f35d6cc93cf968f376db5d1db997fd6a0444f78d9fa1902
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
 Name: MerryChristmas
