@@ -408,6 +408,40 @@ Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validati
 Name: BoringSSLCertFix
 Author: iCraze
 
+Package: com.icraze.boringsslcertfix
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/iphoneos-arm64e/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e_20261225-0228_23c8e6a8629c3a6a6266f0a4a1310002f7dbebc69b442eb572e97a919c9a86c7.deb
+Size: 3258
+MD5sum: 0e0a650d58c09ef6e2313cc9308dbe19
+SHA1: c3ee02ab8e6058dfa3f6c4711972f32f928b01e6
+SHA256: 23c8e6a8629c3a6a6266f0a4a1310002f7dbebc69b442eb572e97a919c9a86c7
+SHA512: e86e7a97974857c92d9a3303cde6a8f8c7e5913596ec0d2e4d056d51ce58d787335b745c1423954b04ba235a8c1d99372012049d6c8b83786774614870d68061
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Name: BoringSSLCertFix
+Author: iCraze
+
+Package: com.icraze.mobilebackupfix
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e_20261225-0228_64160be24fa7b417458035eb3563625370df86245c45132afab029bdd082a275.deb
+Size: 3710
+MD5sum: b8f789544800f9e9674074e9749ae244
+SHA1: 3f3f7b1c1c093bc41cbe9257e9ba4989a14c628f
+SHA256: 64160be24fa7b417458035eb3563625370df86245c45132afab029bdd082a275
+SHA512: 683b3309ed9032a3f15d36ce590e9f42e8a548525656b9870a602ab59ed727abf1a53b7ee38d8aaa75a07d50ce9f6fdefbe9700b4bbec40fb36c50ca06a4d1c7
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Name: MobileBackupFix
+Author: iCraze
+
 Package: com.icraze.swipeselection
 Architecture: iphoneos-arm64
 Version: 2.0
