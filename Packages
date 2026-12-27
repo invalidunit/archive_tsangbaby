@@ -1003,6 +1003,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.2.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3276
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.galaxy_1.2.7_iphoneos-arm64_20261227-1939_fc8207435709d70ef119fbc80f3b0ca0ec74652712b6757f24ba174671db2e9d.deb
+Size: 808046
+MD5sum: 7803ea1a953edb6709be5fbd67e5f3d7
+SHA1: 4ffc4742a630714470a7d91faaaeaf25b87f7500
+SHA256: fc8207435709d70ef119fbc80f3b0ca0ec74652712b6757f24ba174671db2e9d
+SHA512: 31011f2040dca177c6a353ee4c28bfe1f3e2fe438e8bf47d4d1fa513d71751a85290c2c66738fa12f92c1e7be410b323691709ed834479012f3abfeda641185e
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.9.17
 Section: Tweaks
@@ -1091,6 +1110,25 @@ MD5sum: ad9a7c9933a9d2ff6222f546006a1f9d
 SHA1: bce09314dfa62bf78cd9f39c3a27da3c82115fb2
 SHA256: c1e0ebea5ce170533af269c24a8bc6d5834b6be099406a89fbf1a06a73c6dcd5
 SHA512: 572c1c28a00430f39cf242ff7352b66919102cf9184ba414e87178a03fbc3b4d928543f83c065f12549eb317ff9be90db5e6c4482b46cf3181f9dcefaa7cc0f5
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.2.7
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3276
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.2.7_iphoneos-arm64e_20261227-1939_ad4af6155e441ebe4528f690140d4d5a61db82fd4ead49ead2843486cbf6348c.deb
+Size: 807576
+MD5sum: 1d8ec971922a676bb456b35c60a11c0a
+SHA1: a9670388d6cb87281a052da74151c03bfaaa8758
+SHA256: ad4af6155e441ebe4528f690140d4d5a61db82fd4ead49ead2843486cbf6348c
+SHA512: 2d821a7f3ec00f2ebc40949ec36b458c368c1426afa472791e44f3aaa14b1ba785f28ef64c5979b533d7e05d9c1b8cc864a3b2586da346566e1e31dcd6542d6c
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
@@ -1839,6 +1877,23 @@ MD5sum: 0b5918d87dbcd5ce530cb6d24f23cd5b
 SHA1: 938eba80b0608ac5c3204635de8241a33dfb70eb
 SHA256: 78d786e793ffdd771ad23e40b1dd22ba2a06fbbcceacbbc7e3da75861214108f
 SHA512: d8b2484cf1c9caefad1a881e8316e20b01bd22c779157ecc064b1f09092ff5755e4da0e90165a684c8477c1759259459fb5eda508df062390dcdeb93684b56f7
+Description: Remove the "Update Swiftgram" announcement card from the Swiftgram chat list (tested target: Swiftgram 12.2.3)
+Name: SwiftgramNoUpdate
+Author: Tsangbaby
+
+Package: com.tsangbaby.swifgramnoupdate
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 184
+Depends: mobilesubstrate
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.swifgramnoupdate_1.0.2_iphoneos-arm64e_20261227-1939_0b56b98d3b35ca4ab6f9df282431afb10c6ce8b0e1897ce016fd61bedbb4c24a.deb
+Size: 4768
+MD5sum: 311521c10fc7d430e191e848fc8d6f40
+SHA1: 2880cd05325beb90057b70277754966435ccccba
+SHA256: 0b56b98d3b35ca4ab6f9df282431afb10c6ce8b0e1897ce016fd61bedbb4c24a
+SHA512: 142710f0ca6946494e9a9f6f50b3f4ffe7de870f629631be256309ae112b1257239782be6b5f7707d7c6b548985551118f93fca0496358042494643d145be224
 Description: Remove the "Update Swiftgram" announcement card from the Swiftgram chat list (tested target: Swiftgram 12.2.3)
 Name: SwiftgramNoUpdate
 Author: Tsangbaby
