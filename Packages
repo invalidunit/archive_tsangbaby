@@ -908,6 +908,28 @@ Author: Tsangbaby
 Icon: file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
 
 Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1064
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.dragenablerx_1.0.8_iphoneos-arm64_20261229-1709_c617625fc4ccba83fde982b1f9d2dcd56ae4e698e839c40030640b4f5048e5e0.deb
+Size: 336288
+MD5sum: 051e5acb464908c3a75222de5d38b3bc
+SHA1: 4f55ece10649f20af5950c03fcb582749bc5087e
+SHA256: c617625fc4ccba83fde982b1f9d2dcd56ae4e698e839c40030640b4f5048e5e0
+SHA512: 16bf06bcd131bdd9eea6153fe97bda437e06bbb5189485a5474385564f54d56099fc6b2dffe39d4154db450ceaadb771d778444349e9633e58b84b71f9d2eabf
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -926,6 +948,28 @@ SHA512: cb603f6f87410c2b054ddb88bd96fa50c30c122b85405f1f9dcabd570b335206872251b9
 Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
 Name: DragEnablerX
 Author: Tsangbaby
+
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1064
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.dragenablerx_1.0.8_iphoneos-arm64e_20261229-1709_4bcb9fc7d14f043f1db0e13c4fbf9c5c3b7ea81dc88d8412c861ea5558bbca5f.deb
+Size: 335684
+MD5sum: 6c47d7322f61aa3391059f3e01fccc0c
+SHA1: b72f03d65aaad0a7e3455736373ac23b4d467442
+SHA256: 4bcb9fc7d14f043f1db0e13c4fbf9c5c3b7ea81dc88d8412c861ea5558bbca5f
+SHA512: 134fc8886041f7768f5f7989d04cd418400e0498b76ffb79c5f79ab7d9f2c737aab6bdd16d1424f68150e42ea1d0f3eab3e593496cecf27767011b4ff925bff7
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 
 Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64
@@ -2018,6 +2062,26 @@ Name: No Apple MobileRepair(RootHide)
 Author: xybp888
 Depiction: https://apt.htv123.com/view/185
 SileoDepiction: https://apt.htv123.com/sileo/185
+
+Package: cz.kolbi.appenumguard
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: Tweaks
+Maintainer: Kolbicz
+Installed-Size: 72
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: ./debs/iphoneos-arm64e/cz.kolbi.appenumguard_1.2_iphoneos-arm64e_20261229-1709_677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8.deb
+Size: 3454
+MD5sum: d4c47d024f6d15e94a7f2a3391ef35bb
+SHA1: eade2a1f5439ca34b59b54eaf32c48c81b6e3ef5
+SHA256: 677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8
+SHA512: 6fdc23e596d46f0fa79ae57d8d6c395280f8343d47483b52948b12f080fbe0dddbcfe3425bba58d2436942cd3b46f8f62a34d94014ce721c7bc789d0a35699a6
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Name: AppEnumGuard
+Author: Kolbicz
 
 Package: dev.traurige.batterybuddy
 Architecture: iphoneos-arm64
