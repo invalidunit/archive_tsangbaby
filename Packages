@@ -952,6 +952,28 @@ Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
 
 Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1256
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.dragenablerx_1.1.1_iphoneos-arm64_20261230-1146_5aa21e47665bbe6febf5d9d29578128055404411ca445bf66bba79a6fd439c4a.deb
+Size: 387874
+MD5sum: 68a8ffdae6b273cbe32a852ddf6b4fa3
+SHA1: 515080c21ceb5dae656e0da670c92ceb5a1e4cb7
+SHA256: 5aa21e47665bbe6febf5d9d29578128055404411ca445bf66bba79a6fd439c4a
+SHA512: b3fe1c5d62b05875806c6a7fa166ce2275d18e90abf712374d0dfdce3fcbd10d9a7a64dfac8ebc6b85923860e8354d6dc00c2e613bd3b570c121543c21d123a2
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
 Architecture: iphoneos-arm64e
 Version: 1.0.3
 Section: Tweaks
@@ -1009,6 +1031,28 @@ MD5sum: d1dce6ef8e56a729de4d6dcfdce875af
 SHA1: 7a35478b2056e55fb6349b6734e4b879d7eb3937
 SHA256: 9e98d4bb1991fa6cd711c7a9f956e44bc35aa87b6e2134c01826cb597f1eec3c
 SHA512: 01356b90a0162cdc216018272adefd451f3c57dca32d2d106412cb573a17e4aba4f4f5696719b4fc042444604ce1a05ab927bd8217057b39ca6fb24409207b03
+Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
+Name: DragEnablerX
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/DragEnablerX.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.dragenablerx/depiction.json
+
+Package: com.tsangbaby.dragenablerx
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 1256
+Provides: com.tsangbaby.dragenabler
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.dragenablerx_1.1.1_iphoneos-arm64e_20261230-1146_b9541a7c40e7539a71079f7342a9fccf84952c4db930950b8be048ee031c3507.deb
+Size: 387210
+MD5sum: c63aebad4cac99f58b4d15684699181a
+SHA1: 8181473d144430da39bfeb72ad732b01502e43fc
+SHA256: b9541a7c40e7539a71079f7342a9fccf84952c4db930950b8be048ee031c3507
+SHA512: dd9c3649d9d15e20d75e349296c534fb09c7ac3558a1d4be8adfa443a1cd0990f177569a9c1693ce8b1edc94995840efebbaf9680f98969ce2dc2ad178ac15ff
 Description: Drag and drop for WeChat and QQ: drag chat text, stickers and files out to other apps, drop photos, text and videos from Photos, Safari or Files into a chat, and drag photos and videos out of the full-screen viewer. iOS 15+, RootHide / Rootless. 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。
 Name: DragEnablerX
 Author: Tsangbaby
@@ -1130,6 +1174,25 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64_20261230-1146_a5c1a00c235a45e71b6e671aded5d75b15676f0edb80548721bc98831534f12b.deb
+Size: 1011486
+MD5sum: 806eeb3d86de4cbf437c1edf8fe70593
+SHA1: 6ed3066e852acd2985601367cb36f0fa7a724f71
+SHA256: a5c1a00c235a45e71b6e671aded5d75b15676f0edb80548721bc98831534f12b
+SHA512: 42352472ea085deb39385b4a271771181dd194b1456f53e8cd85929d48a9913492fcf390c7cae6845a1aaf04df69bb00962271a552765e2d8f806e6117b46661
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
 Architecture: iphoneos-arm64e
 Version: 0.9.17
 Section: Tweaks
@@ -1237,6 +1300,25 @@ MD5sum: 1d8ec971922a676bb456b35c60a11c0a
 SHA1: a9670388d6cb87281a052da74151c03bfaaa8758
 SHA256: ad4af6155e441ebe4528f690140d4d5a61db82fd4ead49ead2843486cbf6348c
 SHA512: 2d821a7f3ec00f2ebc40949ec36b458c368c1426afa472791e44f3aaa14b1ba785f28ef64c5979b533d7e05d9c1b8cc864a3b2586da346566e1e31dcd6542d6c
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.3.6
+Section: Tweaks
+Maintainer: Tsangbaby
+Installed-Size: 3652
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/iphoneos-arm64e/com.tsangbaby.galaxy_1.3.6_iphoneos-arm64e_20261230-1146_b75cecb2cb0b1b599deb91c753effd404675cf27e5902e8709ce13fca4659cf4.deb
+Size: 1011214
+MD5sum: 7fb5ae23fc9bd37183c8fd47c9b86264
+SHA1: d78aa9fa0864267761060fa90c3053e1adfdb256
+SHA256: b75cecb2cb0b1b599deb91c753effd404675cf27e5902e8709ce13fca4659cf4
+SHA512: e05e76cd3ce602d5da674f864dbc2ca697e18343303a57782fb5b412c841a03539a49d1bd09192dba24575a13784d4639169d624a24e1f6df4839f3dfbb085ee
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
